@@ -40,11 +40,16 @@ export const site = {
     /** No street address has been supplied, so no map is shown. */
     streetAddress: null as Claim | null,
   },
-  /** Only accounts that exist and are active. Icons appear only when a URL is set. */
+  /**
+   * Social profiles, in footer order. Paste the full profile URL for each account
+   * (e.g. https://www.instagram.com/yourhandle). An icon appears only when its URL is set,
+   * and every URL is also added to the Organization structured data (sameAs).
+   */
   social: [
-    { name: 'LinkedIn', url: null as string | null },
-    { name: 'Instagram', url: null as string | null },
     { name: 'Facebook', url: null as string | null },
+    { name: 'TikTok', url: null as string | null },
+    { name: 'Instagram', url: null as string | null },
+    { name: 'LinkedIn', url: null as string | null },
   ],
   copyrightHolder: 'Lamza Global Holdings Inc.',
 };
