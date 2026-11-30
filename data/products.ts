@@ -121,7 +121,7 @@ export const products: Product[] = [
       'Firm, smoky and full of flavour, smoked catfish deepens soups and stews such as egusi and pepper soup.',
       quoteLine,
     ],
-    primaryImage: img('smoked-catfish', 'Pieces of smoked catfish with dark, glossy skin'),
+    primaryImage: img('smoked-catfish-photo', 'Smoked catfish curled into rings in a woven basket'),
     linkLabel: 'View smoked catfish',
     countryOfOrigin: origin('Malawi'),
     seoTitle: 'Smoked Catfish from Malawi | Wholesale | Lamza Foods',

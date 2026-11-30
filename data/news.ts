@@ -58,8 +58,8 @@ export const articles: NewsArticle[] = [
       'Smoked catfish gives egusi, okra soup and pepper soup their depth. Here’s how cooks prepare it, which dishes rely on it, and what to look for when buying it.',
     content: [],
     featuredImage: {
-      src: '/images/products/smoked-catfish.webp',
-      alt: 'Pieces of smoked catfish with dark, glossy skin',
+      src: '/images/products/smoked-catfish-photo.webp',
+      alt: 'Smoked catfish curled into rings in a woven basket',
       width: 552,
       height: 448,
     },

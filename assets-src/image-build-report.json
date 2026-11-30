@@ -14,13 +14,6 @@
     "kb": 27
   },
   {
-    "name": "smoked-catfish",
-    "kind": "upscaled",
-    "from": "552x448",
-    "out": "552x448",
-    "kb": 29
-  },
-  {
     "name": "cassava-flour",
     "kind": "upscaled",
     "from": "552x448",
@@ -47,6 +40,13 @@
     "from": "1120x909",
     "out": "1104x896",
     "kb": 178
+  },
+  {
+    "name": "smoked-catfish-photo",
+    "kind": "original",
+    "from": "1493x1212",
+    "out": "1104x896",
+    "kb": 128
   },
   {
     "name": "farmland",

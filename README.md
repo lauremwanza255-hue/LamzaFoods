@@ -118,7 +118,7 @@ docs/                verification checklist, test report, Supabase schema, visua
 **Photo sources.** The build environment could not reach any stock or image-generation service,
 so the photographs come from the supplied mock-ups:
 
-- Usipa, smoked catfish, cassava flour, baobab powder and caterpillars are cropped from the
+- Usipa, cassava flour, baobab powder and caterpillars are cropped from the
   homepage reference and upscaled 4× with ESRGAN.
 - The hero is cropped from the same reference. Its printed pack claims were removed; the original
   crop is kept at `assets-src/crops/hero-with-pack-claims.png`.
@@ -126,8 +126,8 @@ so the photographs come from the supplied mock-ups:
 
 **Photos still missing.**
 
-- **Dried salted chambo** uses the real photo supplied by Lamza Foods, cropped to the card ratio
-  (`assets-src/originals/dried-salted-chambo.jpg`; the uncropped original is kept beside it).
+- **Dried salted chambo** and **smoked catfish** use real photos supplied by Lamza Foods, cropped to
+  the card ratio (`assets-src/originals/`; the uncropped originals are kept beside them as `*-full.jpg`).
 - **Kapenta** has no photo yet. Its card shows a branded "Photo coming soon" tile
   (`components/products/PhotoPlaceholder.tsx`) rather than a stand-in of another fish.
 - To add it, save `assets-src/originals/dried-kapenta.jpg` at about 1120×909 px (or larger, same

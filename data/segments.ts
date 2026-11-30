@@ -81,7 +81,7 @@ export const segments: Segment[] = [
       { title: 'Ingredients your guests know', body: 'Smoked catfish for egusi and pepper soup, chambo and usipa for relishes, cassava flour for fufu.' },
       { title: 'Straight answers', body: 'Questions about timing or substitutions get a clear, honest reply.' },
     ],
-    image: '/images/products/smoked-catfish.webp',
+    image: '/images/products/smoked-catfish-photo.webp',
   },
 ];
 
