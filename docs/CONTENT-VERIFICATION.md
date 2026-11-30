@@ -63,8 +63,8 @@ instead of "5+".
 
 | Photo | Status |
 |---|---|
-| Dried salted chambo | **No photo.** The card shows a branded "Photo coming soon" tile |
-| Dried kapenta | **No photo.** Same placeholder tile |
+| Dried salted chambo | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-salted-chambo-full.jpg` |
+| Dried kapenta | **No photo.** The card shows a branded "Photo coming soon" tile |
 | Usipa, smoked catfish, cassava flour, baobab powder, caterpillars | Cropped from the original homepage mock-up and upscaled. Replace with real product photos |
 | Hero | Mock-up photo with the pack claims removed. The pouch artwork is AI-style, not a real pack. Replace with a real photo of chambo, kapenta and catfish |
 | About section | Still the crop-field photo. The brief asks for fish drying on racks, a lakeshore market or the team handling product |

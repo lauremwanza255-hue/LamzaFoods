@@ -66,7 +66,7 @@ export const products: Product[] = [
       'Chambo is one of Malawi’s most valued fish. Salted and dried, it is cooked in stews and tomato-based relishes served with nsima.',
       quoteLine,
     ],
-    primaryImage: null, // needs a photo: "Whole salted and dried chambo fish on a wooden board"
+    primaryImage: img('dried-salted-chambo', 'Whole salted and dried chambo fish piled in a woven basket'),
     linkLabel: 'View dried chambo',
     countryOfOrigin: origin('Malawi'),
     seoTitle: 'Dried Salted Chambo from Malawi | Wholesale | Lamza Foods',

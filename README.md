@@ -126,11 +126,13 @@ so the photographs come from the supplied mock-ups:
 
 **Photos still missing.**
 
-- **Chambo and kapenta** have no photo yet. Their cards show a branded "Photo coming soon" tile
+- **Dried salted chambo** uses the real photo supplied by Lamza Foods, cropped to the card ratio
+  (`assets-src/originals/dried-salted-chambo.jpg`; the uncropped original is kept beside it).
+- **Kapenta** has no photo yet. Its card shows a branded "Photo coming soon" tile
   (`components/products/PhotoPlaceholder.tsx`) rather than a stand-in of another fish.
-- To add one, save `assets-src/originals/dried-salted-chambo.jpg` (or `dried-kapenta.jpg`), add
-  the name to the list in `scripts/build-images.mjs`, set `primaryImage` in `data/products.ts`,
-  and run `npm run images:build`.
+- To add it, save `assets-src/originals/dried-kapenta.jpg` at about 1120×909 px (or larger, same
+  ratio), add it in `scripts/build-images.mjs` like chambo, set `primaryImage` in
+  `data/products.ts`, and run `npm run images:build`.
 
 **Replacing the other photos.** Put the full-resolution originals in `assets-src/originals/` with
 the same names and run `npm run images:build`. Originals take priority automatically.
@@ -151,7 +153,7 @@ The app also runs on any Node 20+ host with `npm run build && npm start`.
 
 - Delivery credentials (Supabase and/or Resend). Until these are set, forms correctly report that inquiries were not sent.
 - Phone number and caterpillar species / CFIA confirmation (both block launch; see the checklist).
-- Chambo and kapenta photos; real hero and About photos.
+- Kapenta photo; real hero and About photos.
 - Verified phone, email, social URLs and production domain.
 - Original vector logo files and high-resolution photography.
 - Verification of every item in `docs/CONTENT-VERIFICATION.md`.

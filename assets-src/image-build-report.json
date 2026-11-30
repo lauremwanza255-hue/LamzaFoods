@@ -42,6 +42,13 @@
     "kb": 25
   },
   {
+    "name": "dried-salted-chambo",
+    "kind": "original",
+    "from": "1120x909",
+    "out": "1104x896",
+    "kb": 178
+  },
+  {
     "name": "farmland",
     "kind": "upscaled",
     "from": "1584x1024",

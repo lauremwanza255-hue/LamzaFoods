@@ -70,10 +70,13 @@ test.describe('homepage', () => {
 
   test('products without a photo show a placeholder, not a stand-in photo', async ({ page }) => {
     await page.goto('/');
+    const kapenta = page.locator('article', { has: page.getByRole('link', { name: 'Dried Kapenta' }) });
+    await expect(kapenta.getByText('Photo coming soon')).toBeVisible();
+    await expect(kapenta.getByText('Origin: Mozambique')).toBeVisible();
+    await expect(kapenta.getByText('View dried kapenta')).toBeVisible();
     const chambo = page.locator('article', { has: page.getByRole('link', { name: 'Dried Salted Chambo' }) });
-    await expect(chambo.getByText('Photo coming soon')).toBeVisible();
-    await expect(chambo.getByText('Origin: Malawi')).toBeVisible();
-    await expect(chambo.getByText('View dried chambo')).toBeVisible();
+    await expect(chambo.getByRole('img', { name: /salted and dried chambo/ })).toBeVisible();
+    await expect(chambo.getByText('Photo coming soon')).toHaveCount(0);
   });
 
   test('who we serve cards preselect the business type on the quote form', async ({ page }) => {
