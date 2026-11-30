@@ -153,7 +153,7 @@ export const products: Product[] = [
       'Made from the dried pulp of the baobab fruit, with a tart, citrus-like taste. Stirred into drinks, porridge and baking.',
       quoteLine,
     ],
-    primaryImage: img('baobab-powder', 'Pale baobab powder next to an open baobab fruit'),
+    primaryImage: img('baobab-powder-photo', 'Beige baobab powder in a woven basket with a whole and a split baobab fruit'),
     linkLabel: 'View baobab powder',
     countryOfOrigin: origin('Malawi'),
     seoTitle: 'Baobab Powder from Malawi | Wholesale | Lamza Foods',

@@ -40,13 +40,14 @@ const report = [];
 report.push(await build('hero', 'hero/lamza-hero-dried-fish-staples.webp', 1400));
 
 // Products whose photos are still crops of the original mock-up. Replace with real photos in assets-src/originals/.
-const products = ['dried-usipa', 'baobab-powder', 'dried-caterpillars'];
+const products = ['dried-usipa', 'dried-caterpillars'];
 for (const p of products) report.push(await build(p, `products/${p}.webp`, 552, { height: 448 }));
 // Real product photography is rendered at 2x so detail pages stay sharp.
 report.push(await build('dried-salted-chambo', 'products/dried-salted-chambo.webp', 1104, { height: 896 }));
 report.push(await build('smoked-catfish-photo', 'products/smoked-catfish-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-kapenta', 'products/dried-kapenta.webp', 1104, { height: 896 }));
 report.push(await build('cassava-flour-photo', 'products/cassava-flour-photo.webp', 1104, { height: 896 }));
+report.push(await build('baobab-powder-photo', 'products/baobab-powder-photo.webp', 1104, { height: 896 }));
 
 report.push(await build('farmland', 'agriculture/african-farmland-sunrise.webp', 1200));
 report.push(await build('partnership-handshake', 'partnerships/business-handshake.webp', 1000));

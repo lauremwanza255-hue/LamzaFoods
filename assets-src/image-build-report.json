@@ -14,13 +14,6 @@
     "kb": 27
   },
   {
-    "name": "baobab-powder",
-    "kind": "upscaled",
-    "from": "548x448",
-    "out": "552x448",
-    "kb": 20
-  },
-  {
     "name": "dried-caterpillars",
     "kind": "upscaled",
     "from": "548x448",
@@ -54,6 +47,13 @@
     "from": "1493x1212",
     "out": "1104x896",
     "kb": 71
+  },
+  {
+    "name": "baobab-powder-photo",
+    "kind": "original",
+    "from": "1493x1212",
+    "out": "1104x896",
+    "kb": 129
   },
   {
     "name": "farmland",
