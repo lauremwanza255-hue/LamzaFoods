@@ -33,7 +33,7 @@ export const segments: Segment[] = [
       { title: 'Quotes sized to one store', body: 'Tell us your volumes and we quote for what a single shop actually moves.' },
       { title: 'Clear product details', body: 'Each product states its origin and form, so you can answer customer questions.' },
     ],
-    image: '/images/products/dried-usipa.webp',
+    image: '/images/products/dried-usipa-photo.webp',
   },
   {
     slug: 'retailers',

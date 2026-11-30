@@ -115,24 +115,30 @@ docs/                verification checklist, test report, Supabase schema, visua
 
 ## Photography
 
-**Photo sources.** The build environment could not reach any stock or image-generation service,
-so the photographs come from the supplied mock-ups:
+**Product photos.** All seven products (chambo, usipa, kapenta, smoked catfish, cassava flour,
+baobab powder and dried caterpillars) use real photos supplied by Lamza Foods.
 
-- Usipa is cropped from the
-  homepage reference and upscaled 4× with ESRGAN.
-- The hero is cropped from the same reference. Its printed pack claims were removed; the original
-  crop is kept at `assets-src/crops/hero-with-pack-claims.png`.
-- The farmland photo in the About section is a crop as well. The brief asks for it to be replaced.
-
-**Photos still missing.**
-
-- **Dried salted chambo**, **dried kapenta**, **smoked catfish**, **cassava flour**, **baobab powder** and **dried caterpillars** use real photos supplied by Lamza
-  Foods, cropped to the card ratio (`assets-src/originals/`; uncropped originals kept as `*-full.jpg`).
+- Each is cropped to the card ratio and built at 2× in `scripts/build-images.mjs`.
+- Sources are in `assets-src/originals/`, with the uncropped originals kept as `*-full.jpg`.
 - `components/products/PhotoPlaceholder.tsx` shows a branded "Photo coming soon" tile for any future
   product added without a photo (`primaryImage: null`).
 
-**Replacing the other photos.** Put the full-resolution originals in `assets-src/originals/` with
-the same names and run `npm run images:build`. Originals take priority automatically.
+**Still from the original mock-up** (the build environment could not reach any stock or
+image-generation service):
+
+- **Hero.** Its printed pack claims were removed; the original crop is kept at
+  `assets-src/crops/hero-with-pack-claims.png`. The brief asks for a real photo of chambo, kapenta
+  and catfish.
+- **About section farmland.** The brief asks for fish drying on racks, a lakeshore market or the
+  team handling product.
+
+**Replacing a photo.**
+
+1. Put the full-resolution file in `assets-src/originals/`.
+2. Add a `build(...)` line in `scripts/build-images.mjs`, using a new output file name so image
+   caches refresh.
+3. Point the data at the new file.
+4. Run `npm run images:build`.
 
 ## Deployment (Vercel)
 
@@ -150,7 +156,7 @@ The app also runs on any Node 20+ host with `npm run build && npm start`.
 
 - Delivery credentials (Supabase and/or Resend). Until these are set, forms correctly report that inquiries were not sent.
 - Phone number and caterpillar species / CFIA confirmation (both block launch; see the checklist).
-- Real photo for usipa; real hero and About photos.
+- Real hero and About photos.
 - Verified phone, email, social URLs and production domain.
 - Original vector logo files and high-resolution photography.
 - Verification of every item in `docs/CONTENT-VERIFICATION.md`.

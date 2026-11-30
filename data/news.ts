@@ -18,8 +18,8 @@ export const articles: NewsArticle[] = [
       'These three fish can look alike on a shelf. Learn where each comes from, how they differ in size and flavour, and how they are traditionally cooked, so you can stock and label them correctly.',
     content: [],
     featuredImage: {
-      src: '/images/products/dried-usipa.webp',
-      alt: 'Small dried usipa sardines from Lake Malawi in a bowl',
+      src: '/images/products/dried-usipa-photo.webp',
+      alt: 'Small silver dried usipa from Lake Malawi heaped in a woven basket',
       width: 552,
       height: 448,
     },

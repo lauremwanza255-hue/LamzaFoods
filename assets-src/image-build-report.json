@@ -7,13 +7,6 @@
     "kb": 125
   },
   {
-    "name": "dried-usipa",
-    "kind": "upscaled",
-    "from": "544x448",
-    "out": "552x448",
-    "kb": 27
-  },
-  {
     "name": "dried-salted-chambo",
     "kind": "original",
     "from": "1120x909",
@@ -54,6 +47,13 @@
     "from": "1493x1212",
     "out": "1104x896",
     "kb": 140
+  },
+  {
+    "name": "dried-usipa-photo",
+    "kind": "original",
+    "from": "1120x909",
+    "out": "1104x896",
+    "kb": 154
   },
   {
     "name": "farmland",

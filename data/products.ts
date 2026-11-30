@@ -85,7 +85,7 @@ export const products: Product[] = [
       'Usipa are small sardines found only in Lake Malawi. Dried whole, they are fried crisp or simmered in a relish and eaten with nsima.',
       quoteLine,
     ],
-    primaryImage: img('dried-usipa', 'Small dried usipa sardines from Lake Malawi in a bowl'),
+    primaryImage: img('dried-usipa-photo', 'Small silver dried usipa from Lake Malawi heaped in a woven basket'),
     linkLabel: 'View dried usipa',
     countryOfOrigin: origin('Malawi'),
     seoTitle: 'Dried Usipa (Lake Malawi Sardines) | Wholesale | Lamza Foods',

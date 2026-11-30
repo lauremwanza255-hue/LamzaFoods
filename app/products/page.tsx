@@ -20,7 +20,7 @@ export default function ProductsPage() {
         title="Traditional African dried fish and staples"
         intro="Traditional African dried fish and staples from Malawi, Mozambique and Zambia, available wholesale to Canadian grocers, distributors and restaurants. Request a quote for current pack sizes."
         crumbs={[{ name: 'Products', path: '/products' }]}
-        image={{ src: '/images/products/dried-usipa.webp', alt: '' }}
+        image={{ src: '/images/products/dried-usipa-photo.webp', alt: '' }}
       />
       <section aria-label="Product catalogue" className="bg-white py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site">

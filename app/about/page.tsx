@@ -43,7 +43,7 @@ export default function AboutPage() {
             </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-md">
-            <Image src="/images/products/dried-usipa.webp" alt="Small dried usipa sardines from Lake Malawi in a bowl" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
+            <Image src="/images/products/dried-usipa-photo.webp" alt="Small silver dried usipa from Lake Malawi heaped in a woven basket" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
