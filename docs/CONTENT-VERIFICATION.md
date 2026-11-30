@@ -11,7 +11,7 @@ everything still marked unverified.
 | Fact | Where it shows |
 |---|---|
 | Products: dried salted chambo, dried usipa, dried kapenta, smoked catfish, cassava flour, baobab powder, dried caterpillars. No plain dried catfish; African spices dropped | Hero, value strip, Products, catalogue, footer, forms |
-| Origins: Malawi for chambo, usipa, smoked catfish, cassava flour and baobab powder; Mozambique for kapenta; Zambia for caterpillars | Product cards and pages, About badge, Product JSON-LD |
+| Origins: Malawi for chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus flowers; Mozambique for kapenta; Zambia for caterpillars | Product cards and pages, About badge, Product JSON-LD |
 | Email: contact.lamzafoods@gmail.com | Footer, contact page, Organization JSON-LD |
 | Lamza Foods is a trade name of Lamza Global Holdings Inc. | About ("operated by"), footer, copyright, Organization `legalName` |
 | Figures: 10+ direct partnerships with producers and suppliers; 3 sourcing countries | About section stats |
@@ -43,9 +43,8 @@ instead of "5+".
 
 ## Dried hibiscus flowers (added after the brief)
 
-- [ ] **Country of origin.** Not shown until confirmed. Set `countryOfOrigin: origin('…')` in
-  `data/products.ts`. If it is a fourth sourcing country, update the "3 sourcing countries"
-  figure and the About badge.
+- [x] **Country of origin:** Malawi (confirmed by Lamza Foods). Shown on the card, product page and
+  Product JSON-LD; sourcing countries stay at 3.
 - [ ] Approve the product description (names zobo, bissap and sorrel; no health claims).
 
 ## Needed for specific lines of copy (marked unverified in the data)

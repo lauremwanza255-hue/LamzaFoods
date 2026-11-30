@@ -37,7 +37,7 @@ export default function AboutPage() {
                 African kitchens, and we want them to be easy for Canadian stores and restaurants to stock.
               </p>
               <p>
-                Our range now includes cassava flour and baobab powder, also from Malawi, dried caterpillars from Zambia and dried hibiscus flowers.
+                Our range now includes cassava flour, baobab powder and dried hibiscus flowers, also from Malawi, and dried caterpillars from Zambia.
                 Over time, we plan to add more and serve buyers beyond Canada, growing only as fast as we can supply well.
               </p>
             </div>
@@ -54,7 +54,7 @@ export default function AboutPage() {
             <p className="eyebrow">Where our products come from</p>
             <h2 id="figures" className="title-section mt-2 lg:text-[calc(25*var(--u))]">Sourced in Malawi, Mozambique and Zambia</h2>
             <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.7] text-white/88">
-              Chambo, usipa, smoked catfish, cassava flour and baobab powder from Malawi. Kapenta from Mozambique. Dried
+              Chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus flowers from Malawi. Kapenta from Mozambique. Dried
               caterpillars from Zambia.
             </p>
           </div>

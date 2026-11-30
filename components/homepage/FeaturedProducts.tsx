@@ -17,8 +17,8 @@ export function FeaturedProducts() {
             Traditional African dried fish and staples
           </h2>
           <p className="mt-3 text-[16px] leading-[1.6] text-ink-2 lg:mt-[calc(8*var(--u))] lg:text-[max(12.5px,calc(11*var(--u)))]">
-            Our chambo, usipa, smoked catfish, cassava flour and baobab powder come from Malawi, our kapenta from Mozambique,
-            and our dried caterpillars from Zambia. We also carry dried hibiscus flowers. Everything is available wholesale; request a quote for current pack sizes.
+            Our chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus flowers come from Malawi, our kapenta
+            from Mozambique, and our dried caterpillars from Zambia. Everything is available wholesale; request a quote for current pack sizes.
           </p>
         </div>
 

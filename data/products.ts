@@ -22,7 +22,7 @@ export const categories: ProductCategory[] = [
     slug: 'other-products',
     name: 'Other Products',
     navLabel: 'Other Products',
-    description: 'Traditional African foods beyond fish and flour, including dried caterpillars from Zambia and dried hibiscus flowers.',
+    description: 'Traditional African foods beyond fish and flour, including dried caterpillars from Zambia and dried hibiscus flowers from Malawi.',
   },
 ];
 
@@ -192,11 +192,10 @@ export const products: Product[] = [
     ],
     primaryImage: img('dried-hibiscus-flowers', 'Dried deep red hibiscus flowers heaped in a woven basket'),
     linkLabel: 'View dried hibiscus flowers',
-    // Origin not yet confirmed by Lamza Foods. Set with origin('Country') once known.
-    countryOfOrigin: null,
-    seoTitle: 'Dried Hibiscus Flowers (Zobo, Bissap) | Wholesale | Lamza Foods',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Dried Hibiscus Flowers from Malawi | Wholesale | Lamza Foods',
     seoDescription:
-      'Wholesale dried hibiscus flowers for zobo and bissap drinks, supplied to African grocers, distributors and restaurants in Canada. Request a quote.',
+      'Wholesale dried hibiscus flowers from Malawi for zobo and bissap drinks, supplied to African grocers, distributors and restaurants in Canada. Request a quote.',
   },
 ];
 

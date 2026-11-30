@@ -54,3 +54,11 @@ test('FAQ accordion opens and closes', async ({ page }) => {
   await q.click();
   await expect(answer).toBeHidden();
 });
+
+test('dried hibiscus flowers shows its confirmed origin', async ({ page }) => {
+  await page.goto('/products/dried-hibiscus-flowers');
+  await expect(page.locator('dl')).toContainText('Malawi');
+  await page.goto('/');
+  const card = page.locator('article', { has: page.getByRole('link', { name: 'Dried Hibiscus Flowers' }) });
+  await expect(card.getByText('Origin: Malawi')).toBeVisible();
+});
