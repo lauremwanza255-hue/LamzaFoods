@@ -66,7 +66,8 @@ instead of "5+".
 | Dried salted chambo | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-salted-chambo-full.jpg` |
 | Dried kapenta | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-kapenta-full.jpg` |
 | Smoked catfish | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/smoked-catfish-full.jpg` |
-| Usipa, cassava flour, baobab powder, caterpillars | Cropped from the original homepage mock-up and upscaled. Replace with real product photos |
+| Cassava flour | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/cassava-flour-full.jpg` |
+| Usipa, baobab powder, caterpillars | Cropped from the original homepage mock-up and upscaled. Replace with real product photos |
 | Hero | Mock-up photo with the pack claims removed. The pouch artwork is AI-style, not a real pack. Replace with a real photo of chambo, kapenta and catfish |
 | About section | Still the crop-field photo. The brief asks for fish drying on racks, a lakeshore market or the team handling product |
 | Final call to action | Handshake photo removed; it now uses the brand pattern |

@@ -6,6 +6,7 @@ import { DraftNotice } from '@/components/sections/DraftNotice';
 import { Icon } from '@/components/ui/Icon';
 import type { IconName } from '@/types/content';
 import { pageMetadata } from '@/lib/seo';
+import { productBySlug } from '@/data/products';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Our Process',
@@ -62,11 +63,14 @@ export default function OurProcessPage() {
       </section>
       <section aria-label="Products in our process" className="bg-gray-soft/60 py-12">
         <div className="container-site grid grid-cols-2 gap-4 md:grid-cols-4">
-          {['dried-usipa', 'smoked-catfish', 'cassava-flour', 'baobab-powder'].map((s) => (
-            <div key={s} className="relative aspect-[552/448] overflow-hidden rounded-md">
-              <Image src={`/images/products/${s}.webp`} alt="" fill sizes="(min-width: 768px) 22vw, 46vw" className="object-cover" />
-            </div>
-          ))}
+          {['dried-salted-chambo', 'dried-kapenta', 'smoked-catfish', 'cassava-flour'].map((slug) => {
+            const img = productBySlug(slug)?.primaryImage;
+            return img ? (
+              <div key={slug} className="relative aspect-[552/448] overflow-hidden rounded-md">
+                <Image src={img.src} alt="" fill sizes="(min-width: 768px) 22vw, 46vw" className="object-cover" />
+              </div>
+            ) : null;
+          })}
         </div>
       </section>
       <CtaBand title="Work with us" body="Partner with Lamza Foods for authentic African food products supplied with care." />

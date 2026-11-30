@@ -118,7 +118,7 @@ docs/                verification checklist, test report, Supabase schema, visua
 **Photo sources.** The build environment could not reach any stock or image-generation service,
 so the photographs come from the supplied mock-ups:
 
-- Usipa, cassava flour, baobab powder and caterpillars are cropped from the
+- Usipa, baobab powder and caterpillars are cropped from the
   homepage reference and upscaled 4× with ESRGAN.
 - The hero is cropped from the same reference. Its printed pack claims were removed; the original
   crop is kept at `assets-src/crops/hero-with-pack-claims.png`.
@@ -126,7 +126,7 @@ so the photographs come from the supplied mock-ups:
 
 **Photos still missing.**
 
-- **Dried salted chambo**, **dried kapenta** and **smoked catfish** use real photos supplied by Lamza
+- **Dried salted chambo**, **dried kapenta**, **smoked catfish** and **cassava flour** use real photos supplied by Lamza
   Foods, cropped to the card ratio (`assets-src/originals/`; uncropped originals kept as `*-full.jpg`).
 - `components/products/PhotoPlaceholder.tsx` shows a branded "Photo coming soon" tile for any future
   product added without a photo (`primaryImage: null`).
@@ -150,7 +150,7 @@ The app also runs on any Node 20+ host with `npm run build && npm start`.
 
 - Delivery credentials (Supabase and/or Resend). Until these are set, forms correctly report that inquiries were not sent.
 - Phone number and caterpillar species / CFIA confirmation (both block launch; see the checklist).
-- Real photos for usipa, cassava flour, baobab powder and caterpillars; real hero and About photos.
+- Real photos for usipa, baobab powder and caterpillars; real hero and About photos.
 - Verified phone, email, social URLs and production domain.
 - Original vector logo files and high-resolution photography.
 - Verification of every item in `docs/CONTENT-VERIFICATION.md`.

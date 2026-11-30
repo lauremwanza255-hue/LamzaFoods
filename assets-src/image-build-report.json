@@ -14,13 +14,6 @@
     "kb": 27
   },
   {
-    "name": "cassava-flour",
-    "kind": "upscaled",
-    "from": "552x448",
-    "out": "552x448",
-    "kb": 20
-  },
-  {
     "name": "baobab-powder",
     "kind": "upscaled",
     "from": "548x448",
@@ -54,6 +47,13 @@
     "from": "1120x909",
     "out": "1104x896",
     "kb": 193
+  },
+  {
+    "name": "cassava-flour-photo",
+    "kind": "original",
+    "from": "1493x1212",
+    "out": "1104x896",
+    "kb": 71
   },
   {
     "name": "farmland",

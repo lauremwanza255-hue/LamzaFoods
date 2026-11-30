@@ -23,7 +23,7 @@ export default async function RequestAQuotePage({ searchParams }: { searchParams
         title="Request a wholesale quote"
         intro="List the products, quantities and packaging you need. Our team will reply with availability and pricing for your business."
         crumbs={[{ name: 'Request a Quote', path: '/request-a-quote' }]}
-        image={{ src: '/images/products/cassava-flour.webp', alt: '' }}
+        image={{ src: '/images/products/cassava-flour-photo.webp', alt: '' }}
       />
       <section aria-label="Quote request form" className="bg-gray-soft/60 py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site grid gap-10 lg:grid-cols-[1fr_300px]">

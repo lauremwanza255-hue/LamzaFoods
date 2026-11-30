@@ -135,7 +135,7 @@ export const products: Product[] = [
     category: 'flours-powders',
     shortDescription: 'Milled from dried cassava root and used to make fufu, kondowole and other staple dishes.',
     fullDescription: ['Milled from dried cassava root and used to make fufu, kondowole and other staple dishes.', quoteLine],
-    primaryImage: img('cassava-flour', 'Bowl of white cassava flour beside a cassava root'),
+    primaryImage: img('cassava-flour-photo', 'White cassava flour heaped in a woven basket'),
     linkLabel: 'View cassava flour',
     countryOfOrigin: origin('Malawi'),
     seoTitle: 'Cassava Flour from Malawi | Wholesale | Lamza Foods',

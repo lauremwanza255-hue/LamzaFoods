@@ -38,8 +38,8 @@ export const articles: NewsArticle[] = [
       'Before you add African dried fish or other imported staples, check labelling, import documents, storage needs and supplier terms. This checklist covers the questions to ask any supplier, including us.',
     content: [],
     featuredImage: {
-      src: '/images/products/cassava-flour.webp',
-      alt: 'Bowl of white cassava flour beside a cassava root',
+      src: '/images/products/cassava-flour-photo.webp',
+      alt: 'White cassava flour heaped in a woven basket',
       width: 552,
       height: 448,
     },

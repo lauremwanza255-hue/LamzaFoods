@@ -49,7 +49,7 @@ export const segments: Segment[] = [
       { title: 'Packs and labelling', body: 'Tell us your pack and labelling requirements and we will discuss what we can supply.' },
       { title: 'Documentation on request', body: 'Ask for the documentation behind any product before you order.' },
     ],
-    image: '/images/products/cassava-flour.webp',
+    image: '/images/products/cassava-flour-photo.webp',
   },
   {
     slug: 'distributors',
