@@ -14,13 +14,6 @@
     "kb": 27
   },
   {
-    "name": "dried-caterpillars",
-    "kind": "upscaled",
-    "from": "548x448",
-    "out": "552x448",
-    "kb": 25
-  },
-  {
     "name": "dried-salted-chambo",
     "kind": "original",
     "from": "1120x909",
@@ -54,6 +47,13 @@
     "from": "1493x1212",
     "out": "1104x896",
     "kb": 129
+  },
+  {
+    "name": "dried-caterpillars-photo",
+    "kind": "original",
+    "from": "1493x1212",
+    "out": "1104x896",
+    "kb": 140
   },
   {
     "name": "farmland",

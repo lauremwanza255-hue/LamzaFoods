@@ -171,7 +171,7 @@ export const products: Product[] = [
       'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
       quoteLine,
     ],
-    primaryImage: img('dried-caterpillars', 'Bowl of dried caterpillars from Zambia'),
+    primaryImage: img('dried-caterpillars-photo', 'Dried caterpillars from Zambia piled in a woven basket'),
     linkLabel: 'View dried caterpillars',
     countryOfOrigin: origin('Zambia'),
     seoTitle: 'Dried Caterpillars from Zambia | Wholesale | Lamza Foods',
