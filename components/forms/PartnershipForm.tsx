@@ -24,8 +24,8 @@ const initial = {
   company_website: '',
 };
 
-export function PartnershipForm() {
-  const [v, setV] = useState(initial);
+export function PartnershipForm({ businessType = '' }: { businessType?: string }) {
+  const [v, setV] = useState({ ...initial, businessType });
   const f = useInquiry(partnershipSchema);
   const set = <K extends keyof typeof v>(k: K) => (val: (typeof v)[K]) => {
     setV((s) => ({ ...s, [k]: val }));
@@ -40,7 +40,7 @@ export function PartnershipForm() {
       submitLabel="Submit partnership inquiry"
       successTitle="Partnership inquiry received"
       onReset={() => {
-        setV(initial);
+        setV({ ...initial, businessType });
         f.setState({ status: 'idle' });
       }}
     >

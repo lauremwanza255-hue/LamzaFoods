@@ -5,6 +5,7 @@ import { ContactAside } from '@/components/sections/ContactAside';
 import { Icon } from '@/components/ui/Icon';
 import type { IconName } from '@/types/content';
 import { pageMetadata } from '@/lib/seo';
+import { businessTypes } from '@/data/site';
 
 export const metadata: Metadata = pageMetadata({
   title: 'Become a Partner',
@@ -22,7 +23,9 @@ const benefits: { icon: IconName; title: string; body: string }[] = [
   { icon: 'shield-check', title: 'Quality-focused partnerships', body: 'Product quality and clear information come first in every partnership.' },
 ];
 
-export default function BecomeAPartnerPage() {
+export default async function BecomeAPartnerPage({ searchParams }: { searchParams: Promise<{ type?: string }> }) {
+  const { type } = await searchParams;
+  const businessType = (businessTypes as readonly string[]).includes(type ?? '') ? type : undefined;
   return (
     <>
       <PageBanner
@@ -53,7 +56,7 @@ export default function BecomeAPartnerPage() {
           <div className="rounded-md bg-white p-6 shadow-[0_1px_2px_rgba(26,36,83,0.06)] sm:p-8">
             <h2 id="form-heading" className="title-section">Partnership inquiry</h2>
             <p className="mb-6 mt-2 text-[16px] text-ink-2">It takes about three minutes. Our team reviews every partnership inquiry it receives.</p>
-            <PartnershipForm />
+            <PartnershipForm key={businessType ?? 'none'} businessType={businessType} />
           </div>
           <div className="space-y-6">
             <ContactAside title="Prefer to talk first?" />

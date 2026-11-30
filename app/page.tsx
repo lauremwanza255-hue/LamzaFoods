@@ -6,6 +6,7 @@ import { WhoWeServe } from '@/components/homepage/WhoWeServe';
 import { WhyChoose } from '@/components/homepage/WhyChoose';
 import { AboutSection } from '@/components/homepage/AboutSection';
 import { HowOrderingWorks } from '@/components/homepage/HowOrderingWorks';
+import { Testimonials } from '@/components/homepage/Testimonials';
 import { NewsInsights } from '@/components/homepage/NewsInsights';
 import { FinalCta } from '@/components/homepage/FinalCta';
 import { JsonLd } from '@/components/ui/JsonLd';
@@ -36,6 +37,7 @@ export default function HomePage() {
       <WhoWeServe />
       <WhyChoose />
       <AboutSection />
+      <Testimonials />
       <HowOrderingWorks />
       <NewsInsights />
       <FinalCta />

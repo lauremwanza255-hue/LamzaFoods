@@ -216,6 +216,7 @@ export const businessTypes = [
   'Restaurant',
   'Hospitality business',
   'Supermarket',
+  'Home-based reseller',
   'Other',
 ] as const;
 

@@ -14,6 +14,7 @@ test.describe('homepage', () => {
       'serve-title',
       'why-title',
       'about-title',
+      'testimonials-title',
       'ordering-title',
       'final-cta-title',
     ]);
@@ -85,6 +86,21 @@ test.describe('homepage', () => {
     await page.getByRole('link', { name: 'Request a foodservice quote' }).click();
     await expect(page).toHaveURL(/type=Restaurant/);
     await expect(page.getByLabel('Business type')).toHaveValue('Restaurant');
+  });
+
+  test('testimonials show each quote with name and role, and the reseller button preselects the form', async ({ page }) => {
+    await page.goto('/');
+    const section = page.locator('section[aria-labelledby="testimonials-title"]');
+    await expect(section.getByRole('heading', { level: 2 })).toHaveText('Trusted by Small Businesses. Valued by Resellers.');
+    await expect(section.locator('figure')).toHaveCount(3);
+    for (const name of ['Patrick', 'Sarah', 'Naomi']) {
+      const fig = section.locator('figure', { hasText: name });
+      await expect(fig.locator('figcaption')).toContainText('Home-Based Food Reseller');
+    }
+    await expect(section.locator('blockquote').first()).toContainText('Finding quality dried salted Chambo');
+    await section.getByRole('link', { name: 'Become a Reseller' }).click();
+    await expect(page).toHaveURL(/become-a-partner\?type=Home-based(%20|\+)reseller/);
+    await expect(page.getByLabel('Business type')).toHaveValue('Home-based reseller');
   });
 
   test('footer shows confirmed contact details only', async ({ page }) => {

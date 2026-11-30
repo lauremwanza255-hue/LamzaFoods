@@ -87,8 +87,15 @@ instead of "5+".
 
 ## Not yet published
 
-- **Testimonials:** the How Ordering Works strip holds that position until three genuine, approved
-  quotes exist. The interview questions are in the content brief (section 7).
+- **Testimonials:** three quotes supplied by Lamza Foods are published on the homepage
+  (`data/testimonials.ts`), word for word. Before launch, confirm:
+  - [ ] each quote comes from a real customer, and each person approved the final wording and how
+    their name and role appear, in writing;
+  - [ ] Naomi's quote is written in the conditional ("would help me develop"), which reads as someone
+    who has not bought yet. Under Canada's Competition Act, testimonials must reflect genuine
+    experience. Ask Naomi to confirm or update her wording, or replace the quote;
+  - [ ] Patrick's and Sarah's quotes describe an "opportunity". Confirm they have bought from
+    Lamza Foods.
 - **News & Insights:** the three planned articles are drafts in `data/news.ts`. The homepage
   section appears automatically once an article's status is `published`. Do not publish a card
   before its article is written.
