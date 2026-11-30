@@ -115,8 +115,8 @@ docs/                verification checklist, test report, Supabase schema, visua
 
 ## Photography
 
-**Product photos.** All seven products (chambo, usipa, kapenta, smoked catfish, cassava flour,
-baobab powder and dried caterpillars) use real photos supplied by Lamza Foods.
+**Product photos.** All eight products (chambo, usipa, kapenta, smoked catfish, cassava flour,
+baobab powder, dried caterpillars and dried hibiscus flowers) use real photos supplied by Lamza Foods.
 
 - Each is cropped to the card ratio and built at 2× in `scripts/build-images.mjs`.
 - Sources are in `assets-src/originals/`, with the uncropped originals kept as `*-full.jpg`.

@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('search filters products, shows an empty state and resets', async ({ page }) => {
   await page.goto('/products');
   const results = page.locator('#product-results li');
-  await expect(results).toHaveCount(7);
+  await expect(results).toHaveCount(8);
   await page.getByLabel('Search products').fill('kapenta');
   await expect(results).toHaveCount(1);
   await expect(page.getByRole('status').first()).toContainText('Showing 1 product');
@@ -13,7 +13,7 @@ test('search filters products, shows an empty state and resets', async ({ page }
   await expect(page.getByRole('heading', { name: 'No products match your search' })).toBeVisible();
   await page.locator('#product-results').getByRole('link', { name: 'Clear filters' }).click();
   await expect(page.getByLabel('Search products')).toHaveValue('');
-  await expect(results).toHaveCount(7);
+  await expect(results).toHaveCount(8);
 });
 
 test('category filter narrows the catalogue', async ({ page }) => {

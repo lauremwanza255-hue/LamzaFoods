@@ -47,6 +47,7 @@ report.push(await build('cassava-flour-photo', 'products/cassava-flour-photo.web
 report.push(await build('baobab-powder-photo', 'products/baobab-powder-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-caterpillars-photo', 'products/dried-caterpillars-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-usipa-photo', 'products/dried-usipa-photo.webp', 1104, { height: 896 }));
+report.push(await build('dried-hibiscus-flowers', 'products/dried-hibiscus-flowers.webp', 1104, { height: 896 }));
 
 report.push(await build('farmland', 'agriculture/african-farmland-sunrise.webp', 1200));
 report.push(await build('partnership-handshake', 'partnerships/business-handshake.webp', 1000));

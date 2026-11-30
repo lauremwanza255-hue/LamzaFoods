@@ -1,7 +1,7 @@
 import type { Claim, Product, ProductCategory, ProductCategorySlug } from '@/types/content';
 
 /**
- * Product catalogue, as confirmed by Lamza Foods on 30 November 2026
+ * Product catalogue, as confirmed by Lamza Foods on 30 November 2026 (dried hibiscus flowers added later)
  * (docs/content/Lamza_Foods_Homepage_Content.docx). Origins are confirmed.
  * African spices were dropped from the range.
  */
@@ -22,7 +22,7 @@ export const categories: ProductCategory[] = [
     slug: 'other-products',
     name: 'Other Products',
     navLabel: 'Other Products',
-    description: 'Traditional Southern African foods, including dried caterpillars from Zambia.',
+    description: 'Traditional African foods beyond fish and flour, including dried caterpillars from Zambia and dried hibiscus flowers.',
   },
 ];
 
@@ -176,6 +176,27 @@ export const products: Product[] = [
     countryOfOrigin: origin('Zambia'),
     seoTitle: 'Dried Caterpillars from Zambia | Wholesale | Lamza Foods',
     seoDescription: 'Wholesale dried caterpillars from Zambia, a traditional Southern African food, for specialty grocers in Canada. Request a quote.',
+  },
+  {
+    ...base,
+    id: 'p-hibiscus',
+    slug: 'dried-hibiscus-flowers',
+    name: 'Dried Hibiscus Flowers',
+    category: 'other-products',
+    shortDescription:
+      'Deep red dried hibiscus flowers, known as zobo, bissap or sorrel, steeped to make a tart, refreshing drink served hot or cold.',
+    fullDescription: [
+      'Deep red dried hibiscus flowers, known as zobo, bissap or sorrel, steeped to make a tart, refreshing drink served hot or cold.',
+      'Often brewed with ginger, cloves or pineapple peel and sweetened to taste.',
+      quoteLine,
+    ],
+    primaryImage: img('dried-hibiscus-flowers', 'Dried deep red hibiscus flowers heaped in a woven basket'),
+    linkLabel: 'View dried hibiscus flowers',
+    // Origin not yet confirmed by Lamza Foods. Set with origin('Country') once known.
+    countryOfOrigin: null,
+    seoTitle: 'Dried Hibiscus Flowers (Zobo, Bissap) | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale dried hibiscus flowers for zobo and bissap drinks, supplied to African grocers, distributors and restaurants in Canada. Request a quote.',
   },
 ];
 

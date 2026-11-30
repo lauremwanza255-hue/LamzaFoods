@@ -42,7 +42,7 @@ export function AboutSection() {
             Lamza Foods is operated by Lamza Global Holdings Inc. Our roots are in Africa, and our market is Canada. We started
             with dried and smoked fish from Malawi and Mozambique because they are everyday ingredients in many African kitchens,
             and we want them to be easy for Canadian stores and restaurants to stock. Our range now includes cassava flour and
-            baobab powder, also from Malawi, and dried caterpillars from Zambia. Over time, we plan to add more and serve buyers
+            baobab powder, also from Malawi, dried caterpillars from Zambia and dried hibiscus flowers. Over time, we plan to add more and serve buyers
             beyond Canada, growing only as fast as we can supply well.
           </p>
           <p className="mt-5 font-display text-[22px] leading-snug text-green-light lg:mt-[calc(12*var(--u))] lg:text-[calc(16*var(--u))]">

@@ -83,6 +83,7 @@ export const footerColumns: { heading: string; links: NavLink[] }[] = [
       { label: 'Cassava Flour', href: '/products/cassava-flour' },
       { label: 'Baobab Powder', href: '/products/baobab-powder' },
       { label: 'Dried Caterpillars', href: '/products/dried-caterpillars' },
+      { label: 'Dried Hibiscus Flowers', href: '/products/dried-hibiscus-flowers' },
     ],
   },
   {
@@ -129,7 +130,7 @@ export const valuePropositions: Feature[] = [
   {
     icon: 'sprout',
     title: 'A Growing Range',
-    description: 'Dried fish, cassava flour, baobab powder and dried caterpillars today, with more African staples to come.',
+    description: 'Dried fish, cassava flour, baobab powder, dried caterpillars and hibiscus flowers today, with more African staples to come.',
     verified: true,
   },
 ];

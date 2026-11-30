@@ -6,7 +6,7 @@ export const faqGroups: { title: string; items: { q: string; a: string }[] }[] =
   {
     title: 'Products',
     items: [
-      { q: 'Which products does Lamza Foods offer?', a: 'Dried salted chambo, dried usipa (Lake Malawi sardines), dried kapenta, smoked catfish, cassava flour, baobab powder and dried caterpillars. Looking for something else? Tell us what your customers ask for.' },
+      { q: 'Which products does Lamza Foods offer?', a: 'Dried salted chambo, dried usipa (Lake Malawi sardines), dried kapenta, smoked catfish, cassava flour, baobab powder, dried caterpillars and dried hibiscus flowers. Looking for something else? Tell us what your customers ask for.' },
       { q: 'Where do your products come from?', a: 'Our chambo, usipa, smoked catfish, cassava flour and baobab powder come from Malawi, our kapenta from Mozambique, and our dried caterpillars from Zambia.' },
     ],
   },

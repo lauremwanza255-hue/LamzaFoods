@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'African Food Products',
   description:
-    'Wholesale African dried fish and staples from Malawi, Mozambique and Zambia: chambo, usipa, kapenta, smoked catfish, cassava flour, baobab powder and dried caterpillars.',
+    'Wholesale African dried fish and staples from Malawi, Mozambique and Zambia: chambo, usipa, kapenta, smoked catfish, cassava flour, baobab powder, dried caterpillars and dried hibiscus flowers.',
   path: '/products',
 });
 

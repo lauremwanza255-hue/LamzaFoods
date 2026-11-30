@@ -56,6 +56,13 @@
     "kb": 154
   },
   {
+    "name": "dried-hibiscus-flowers",
+    "kind": "original",
+    "from": "1493x1212",
+    "out": "1104x896",
+    "kb": 123
+  },
+  {
     "name": "farmland",
     "kind": "upscaled",
     "from": "1584x1024",

@@ -41,6 +41,13 @@ instead of "5+".
 - [ ] **Dried caterpillars:** confirm the species name (for example, mopane worms) and that the
   product meets CFIA import requirements for edible insects.
 
+## Dried hibiscus flowers (added after the brief)
+
+- [ ] **Country of origin.** Not shown until confirmed. Set `countryOfOrigin: origin('…')` in
+  `data/products.ts`. If it is a fourth sourcing country, update the "3 sourcing countries"
+  figure and the About badge.
+- [ ] Approve the product description (names zobo, bissap and sorrel; no health claims).
+
 ## Needed for specific lines of copy (marked unverified in the data)
 
 - [ ] Food licences held (for example an SFCR licence) and the licence number to show. This affects
@@ -69,6 +76,7 @@ instead of "5+".
 | Cassava flour | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/cassava-flour-full.jpg` |
 | Baobab powder | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/baobab-powder-full.jpg` |
 | Dried caterpillars | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-caterpillars-full.jpg` |
+| Dried hibiscus flowers | **Real product photo** supplied by Lamza Foods; full-size original in `assets-src/originals/dried-hibiscus-flowers-full.jpg` |
 | Dried usipa | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-usipa-full.jpg` |
 | Hero | Mock-up photo with the pack claims removed. The pouch artwork is AI-style, not a real pack. Replace with a real photo of chambo, kapenta and catfish |
 | About section | Still the crop-field photo. The brief asks for fish drying on racks, a lakeshore market or the team handling product |

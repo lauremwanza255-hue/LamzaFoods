@@ -37,7 +37,7 @@ export default function AboutPage() {
                 African kitchens, and we want them to be easy for Canadian stores and restaurants to stock.
               </p>
               <p>
-                Our range now includes cassava flour and baobab powder, also from Malawi, and dried caterpillars from Zambia.
+                Our range now includes cassava flour and baobab powder, also from Malawi, dried caterpillars from Zambia and dried hibiscus flowers.
                 Over time, we plan to add more and serve buyers beyond Canada, growing only as fast as we can supply well.
               </p>
             </div>
