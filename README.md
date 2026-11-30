@@ -126,13 +126,10 @@ so the photographs come from the supplied mock-ups:
 
 **Photos still missing.**
 
-- **Dried salted chambo** and **smoked catfish** use real photos supplied by Lamza Foods, cropped to
-  the card ratio (`assets-src/originals/`; the uncropped originals are kept beside them as `*-full.jpg`).
-- **Kapenta** has no photo yet. Its card shows a branded "Photo coming soon" tile
-  (`components/products/PhotoPlaceholder.tsx`) rather than a stand-in of another fish.
-- To add it, save `assets-src/originals/dried-kapenta.jpg` at about 1120×909 px (or larger, same
-  ratio), add it in `scripts/build-images.mjs` like chambo, set `primaryImage` in
-  `data/products.ts`, and run `npm run images:build`.
+- **Dried salted chambo**, **dried kapenta** and **smoked catfish** use real photos supplied by Lamza
+  Foods, cropped to the card ratio (`assets-src/originals/`; uncropped originals kept as `*-full.jpg`).
+- `components/products/PhotoPlaceholder.tsx` shows a branded "Photo coming soon" tile for any future
+  product added without a photo (`primaryImage: null`).
 
 **Replacing the other photos.** Put the full-resolution originals in `assets-src/originals/` with
 the same names and run `npm run images:build`. Originals take priority automatically.
@@ -153,7 +150,7 @@ The app also runs on any Node 20+ host with `npm run build && npm start`.
 
 - Delivery credentials (Supabase and/or Resend). Until these are set, forms correctly report that inquiries were not sent.
 - Phone number and caterpillar species / CFIA confirmation (both block launch; see the checklist).
-- Kapenta photo; real hero and About photos.
+- Real photos for usipa, cassava flour, baobab powder and caterpillars; real hero and About photos.
 - Verified phone, email, social URLs and production domain.
 - Original vector logo files and high-resolution photography.
 - Verification of every item in `docs/CONTENT-VERIFICATION.md`.

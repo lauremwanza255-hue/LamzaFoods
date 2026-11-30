@@ -104,7 +104,7 @@ export const products: Product[] = [
       'Kapenta are small freshwater sardines, popular in Zambia, Zimbabwe and Mozambique, where ours are caught. Dried whole, they are fried or stewed and eaten with nsima or sadza.',
       quoteLine,
     ],
-    primaryImage: null, // needs a photo: "Bowl of small dried kapenta sardines"
+    primaryImage: img('dried-kapenta', 'Small dried kapenta sardines filling a woven basket'),
     linkLabel: 'View dried kapenta',
     countryOfOrigin: origin('Mozambique'),
     seoTitle: 'Dried Kapenta from Mozambique | Wholesale | Lamza Foods',

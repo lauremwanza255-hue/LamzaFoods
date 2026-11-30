@@ -49,6 +49,13 @@
     "kb": 128
   },
   {
+    "name": "dried-kapenta",
+    "kind": "original",
+    "from": "1120x909",
+    "out": "1104x896",
+    "kb": 193
+  },
+  {
     "name": "farmland",
     "kind": "upscaled",
     "from": "1584x1024",
