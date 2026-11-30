@@ -46,10 +46,10 @@ export const site = {
    * and every URL is also added to the Organization structured data (sameAs).
    */
   social: [
-    { name: 'Facebook', url: null as string | null },
-    { name: 'TikTok', url: null as string | null },
-    { name: 'Instagram', url: null as string | null },
-    { name: 'LinkedIn', url: null as string | null },
+    { name: 'Facebook', url: 'https://www.facebook.com/lamzafoods/' as string | null },
+    { name: 'TikTok', url: 'https://www.tiktok.com/@lamzafoods' as string | null },
+    { name: 'Instagram', url: 'https://www.instagram.com/lamzafoods/' as string | null },
+    { name: 'LinkedIn', url: null as string | null }, // add the company page URL when it exists
   ],
   copyrightHolder: 'Lamza Global Holdings Inc.',
 };

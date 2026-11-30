@@ -36,6 +36,7 @@ test('homepage title and structured data', async ({ page }) => {
   expect(org.legalName).toBe('Lamza Global Holdings Inc.');
   expect(org.email).toBe('contact.lamzafoods@gmail.com');
   expect(org.telephone).toBeUndefined();
+  expect(org.sameAs).toEqual(['https://www.facebook.com/lamzafoods/', 'https://www.tiktok.com/@lamzafoods', 'https://www.instagram.com/lamzafoods/']);
   expect(types.some((t) => t['@type'] === 'WebSite')).toBe(true);
 });
 

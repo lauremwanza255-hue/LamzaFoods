@@ -93,6 +93,12 @@ test.describe('homepage', () => {
     await expect(footer.getByRole('link', { name: 'contact.lamzafoods@gmail.com' })).toBeVisible();
     await expect(footer.locator('a[href^="tel:"]')).toHaveCount(0);
     await expect(footer).toContainText('© ' + new Date().getFullYear() + ' Lamza Global Holdings Inc.');
-    await expect(footer.getByRole('list', { name: 'Social media' })).toHaveCount(0);
+    const social = footer.getByRole('list', { name: 'Social media' }).getByRole('link');
+    await expect(social).toHaveCount(3);
+    expect(await social.evaluateAll((a) => a.map((x) => [x.getAttribute('aria-label'), x.getAttribute('href'), x.getAttribute('target')]))).toEqual([
+      ['Lamza Foods on Facebook', 'https://www.facebook.com/lamzafoods/', '_blank'],
+      ['Lamza Foods on TikTok', 'https://www.tiktok.com/@lamzafoods', '_blank'],
+      ['Lamza Foods on Instagram', 'https://www.instagram.com/lamzafoods/', '_blank'],
+    ]);
   });
 });

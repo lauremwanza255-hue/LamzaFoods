@@ -32,7 +32,8 @@ instead of "5+".
 - Footer links to Careers, Our Partners, Certifications, Documents, Export, FAQs and Food Safety.
   Those pages still exist with honest empty states, but they are not linked from the footer,
   are left out of the sitemap and are marked `noindex` until they have real content.
-- Social icons. None are shown until real profile URLs are added in `data/site.ts`.
+- Placeholder social icons. Only real profiles are shown: Facebook, TikTok and Instagram (confirmed
+  by Lamza Foods). LinkedIn appears once its URL is added to `site.social` in `data/site.ts`.
 
 ## Blocking launch
 
