@@ -7,7 +7,7 @@ export function ContactAside({ title = 'Talk to our team' }: { title?: string })
   const { contact } = site;
   const items = [
     showClaim(contact.email) && { icon: Mail, label: 'Email', node: <a className="prose-link break-all" href={`mailto:${contact.email.value}`}>{contact.email.value}</a> },
-    showClaim(contact.phone) && { icon: Phone, label: 'Telephone', node: <a className="prose-link" href={contact.phoneHref}>{contact.phone.value}</a> },
+    contact.phone && showClaim(contact.phone) && { icon: Phone, label: 'Telephone', node: <a className="prose-link" href={contact.phoneHref}>{contact.phone!.value}</a> },
     showClaim(contact.location) && { icon: MapPin, label: 'Location', node: <span>{contact.location.value}</span> },
   ].filter(Boolean) as { icon: typeof Mail; label: string; node: React.ReactNode }[];
   return (

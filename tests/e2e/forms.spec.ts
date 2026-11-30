@@ -77,19 +77,19 @@ test('partnership form supports multi-select products and validates', async ({ p
   await page.getByLabel('City').fill('Calgary');
   await page.getByLabel('Business type').selectOption('Retailer');
   await page.getByRole('checkbox', { name: 'Cassava Flour' }).check();
-  await page.getByRole('checkbox', { name: 'African Spices' }).check();
+  await page.getByRole('checkbox', { name: 'Smoked Catfish' }).check();
   await page.getByLabel('Estimated order volume').selectOption('Not sure yet');
   await page.getByLabel('Preferred contact method').selectOption('Email');
   await page.getByRole('checkbox', { name: /I agree/ }).check();
   await page.waitForTimeout(2600);
   await page.getByRole('button', { name: 'Submit partnership inquiry' }).click();
   await expect(page.getByText('Partnership inquiry received')).toBeVisible();
-  expect(body.productsOfInterest).toEqual(['Cassava Flour', 'African Spices']);
+  expect(body.productsOfInterest).toEqual(['Cassava Flour', 'Smoked Catfish']);
 });
 
 test('quote form adds and removes product lines', async ({ page }) => {
-  await page.goto('/request-a-quote?product=edible-dried-caterpillars');
-  await expect(page.getByRole('combobox', { name: 'Product' }).first()).toHaveValue('Edible Dried Caterpillars');
+  await page.goto('/request-a-quote?product=dried-caterpillars');
+  await expect(page.getByRole('combobox', { name: 'Product' }).first()).toHaveValue('Dried Caterpillars');
   await page.getByRole('button', { name: 'Add another product' }).click();
   await expect(page.getByText('Product 2', { exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Remove product 2' }).click();

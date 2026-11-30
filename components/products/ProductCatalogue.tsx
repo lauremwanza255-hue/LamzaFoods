@@ -67,7 +67,7 @@ export function ProductCatalogue({
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="e.g. cassava, fish, spices"
+              placeholder="e.g. chambo, kapenta, cassava"
               className="field-control pl-10"
               aria-controls="product-results"
             />
@@ -100,7 +100,7 @@ export function ProductCatalogue({
 
       <div id="product-results" className="mt-8">
         {results.length ? (
-          <ul className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
             {results.map((p) => (
               <li key={p.slug}>
                 <ProductCard product={p} headingLevel="h2" sizes="(min-width: 1024px) 22vw, (min-width: 768px) 30vw, 46vw" />

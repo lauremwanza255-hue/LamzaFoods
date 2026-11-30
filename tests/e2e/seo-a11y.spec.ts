@@ -1,7 +1,7 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
 
-const pages = ['/', '/products', '/products/cassava-flour', '/about', '/our-process', '/markets', '/markets/wholesale', '/news', '/contact', '/become-a-partner', '/request-a-quote', '/faqs', '/certifications', '/privacy-policy'];
+const pages = ['/', '/products', '/products/cassava-flour', '/about', '/our-process', '/who-we-serve', '/who-we-serve/distributors', '/news', '/contact', '/become-a-partner', '/request-a-quote', '/faqs', '/certifications', '/privacy-policy'];
 
 for (const path of pages) {
   test(`axe: no serious accessibility violations on ${path}`, async ({ page }) => {
@@ -29,9 +29,14 @@ test('pages have unique titles, descriptions and canonical URLs', async ({ page 
 
 test('homepage title and structured data', async ({ page }) => {
   await page.goto('/');
-  await expect(page).toHaveTitle('Lamza Foods | Authentic African Food Products & Global Supply');
+  await expect(page).toHaveTitle('Wholesale African Food Supplier in Canada | Lamza Foods');
   const ld = await page.locator('script[type="application/ld+json"]').allInnerTexts();
-  expect(ld.some((s) => JSON.parse(s)['@type'] === 'Organization')).toBe(true);
+  const types = ld.map((s) => JSON.parse(s));
+  const org = types.find((t) => t['@type'] === 'Organization');
+  expect(org.legalName).toBe('Lamza Global Holdings Inc.');
+  expect(org.email).toBe('contact.lamzafoods@gmail.com');
+  expect(org.telephone).toBeUndefined();
+  expect(types.some((t) => t['@type'] === 'WebSite')).toBe(true);
 });
 
 test('staging stays out of search indexes by default', async ({ page, request }) => {
@@ -40,12 +45,13 @@ test('staging stays out of search indexes by default', async ({ page, request })
   const robots = await (await request.get('/robots.txt')).text();
   expect(robots).toContain('Disallow: /');
   const sitemap = await (await request.get('/sitemap.xml')).text();
-  expect(sitemap).toContain('/products/dried-lake-malawi-sardines-usipa');
-  expect(sitemap).not.toContain('what-is-baobab-powder'); // drafts are not listed
+  expect(sitemap).toContain('/products/dried-usipa');
+  expect(sitemap).not.toContain('/careers');
+  expect(sitemap).not.toContain('african-dried-fish-guide'); // drafts are not listed
 });
 
 test('draft articles are not published in production', async ({ page }) => {
-  const res = await page.goto('/news/what-is-baobab-powder');
+  const res = await page.goto('/news/african-dried-fish-guide');
   expect(res?.status()).toBe(404);
   await page.goto('/news');
   await expect(page.getByText('Articles are on their way')).toBeVisible();
@@ -68,4 +74,19 @@ test('images have alt text and below-the-fold images are lazy', async ({ page })
   await expect(heroImg).not.toHaveAttribute('loading', 'lazy');
   const farm = page.locator('section[aria-labelledby="about-title"] img');
   await expect(farm).toHaveAttribute('loading', 'lazy');
+});
+
+test('product pages carry Product structured data with origin and no price', async ({ page }) => {
+  await page.goto('/products/dried-kapenta');
+  const ld = (await page.locator('script[type="application/ld+json"]').allInnerTexts()).map((s) => JSON.parse(s));
+  const product = ld.find((t) => t['@type'] === 'Product');
+  expect(product.countryOfOrigin.name).toBe('Mozambique');
+  expect(product.offers).toBeUndefined();
+});
+
+test('placeholder pages are kept out of search results', async ({ page }) => {
+  for (const path of ['/careers', '/partners', '/certifications', '/documents']) {
+    await page.goto(path);
+    expect(await page.locator('meta[name="robots"]').getAttribute('content'), path).toContain('noindex');
+  }
 });

@@ -6,18 +6,30 @@ test.describe('homepage', () => {
     const sections = await page.locator('main > section').evaluateAll((els) =>
       els.map((e) => e.getAttribute('aria-labelledby') || e.getAttribute('aria-label')),
     );
-    expect(sections).toEqual(['hero-title', 'Why businesses work with Lamza Foods', 'products-title', 'about-title', 'benefits-title', 'partner-title']);
+    // Order from the homepage content brief; News & Insights stays hidden until an article is published.
+    expect(sections).toEqual([
+      'hero-title',
+      'What Lamza Foods offers',
+      'products-title',
+      'serve-title',
+      'why-title',
+      'about-title',
+      'ordering-title',
+      'final-cta-title',
+    ]);
     await expect(page.locator('header')).toBeVisible();
     await expect(page.locator('footer')).toBeVisible();
     const names = await page.locator('section[aria-labelledby="products-title"] ul h3').allInnerTexts();
     expect(names).toEqual([
-      'Dried & Smoked Catfish',
-      'Dried Lake Malawi Sardines (Usipa)',
+      'Dried Salted Chambo',
+      'Dried Usipa (Lake Malawi Sardines)',
+      'Dried Kapenta',
+      'Smoked Catfish',
       'Cassava Flour',
       'Baobab Powder',
-      'African Spices',
-      'Edible Dried Caterpillars',
+      'Dried Caterpillars',
     ]);
+    await expect(page.locator('body')).not.toContainText(/African Spices|100%|50\+|Nutritious|123 4567/);
   });
 
   test('uses the official logo artwork, brand colours and fonts', async ({ page }) => {
@@ -26,7 +38,7 @@ test.describe('homepage', () => {
     await expect(page.locator('footer img[src="/brand/logo-dark.svg"]')).toBeVisible();
     const hero = page.locator('section[aria-labelledby="hero-title"]');
     expect(await hero.evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgb(26, 36, 83)');
-    const btn = page.getByRole('link', { name: 'Explore our products' });
+    const btn = page.getByRole('link', { name: 'Request a Wholesale Quote' }).first();
     expect(await btn.evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgb(56, 133, 63)');
     expect(await page.locator('body').evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/Hind Siliguri|hindSiliguri/);
     expect(await page.locator('h1').evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/Libre Baskerville|libreBaskerville/);
@@ -45,12 +57,38 @@ test.describe('homepage', () => {
     });
   }
 
-  test('hero buttons link to the catalogue and the partner page', async ({ page }) => {
+  test('hero buttons lead to the quote form and the catalogue', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: 'Explore our products' }).click();
+    const hero = page.locator('section[aria-labelledby="hero-title"]');
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(/Wholesale African dried fish and foods for Canadian businesses/);
+    await hero.getByRole('link', { name: 'Request a Wholesale Quote' }).click();
+    await expect(page).toHaveURL(/\/request-a-quote$/);
+    await page.goto('/');
+    await hero.getByRole('link', { name: 'View our products' }).click();
     await expect(page).toHaveURL(/\/products$/);
+  });
+
+  test('products without a photo show a placeholder, not a stand-in photo', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: 'Partner with us' }).click();
-    await expect(page).toHaveURL(/\/become-a-partner$/);
+    const chambo = page.locator('article', { has: page.getByRole('link', { name: 'Dried Salted Chambo' }) });
+    await expect(chambo.getByText('Photo coming soon')).toBeVisible();
+    await expect(chambo.getByText('Origin: Malawi')).toBeVisible();
+    await expect(chambo.getByText('View dried chambo')).toBeVisible();
+  });
+
+  test('who we serve cards preselect the business type on the quote form', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Request a foodservice quote' }).click();
+    await expect(page).toHaveURL(/type=Restaurant/);
+    await expect(page.getByLabel('Business type')).toHaveValue('Restaurant');
+  });
+
+  test('footer shows confirmed contact details only', async ({ page }) => {
+    await page.goto('/');
+    const footer = page.locator('footer');
+    await expect(footer.getByRole('link', { name: 'contact.lamzafoods@gmail.com' })).toBeVisible();
+    await expect(footer.locator('a[href^="tel:"]')).toHaveCount(0);
+    await expect(footer).toContainText('© ' + new Date().getFullYear() + ' Lamza Global Holdings Inc.');
+    await expect(footer.getByRole('list', { name: 'Social media' })).toHaveCount(0);
   });
 });

@@ -10,6 +10,7 @@ export const metadata: Metadata = pageMetadata({
   title: 'Our Partners',
   description: 'Lamza Foods works with producers, suppliers, retailers and distributors. Learn about partnership opportunities.',
   path: '/partners',
+  noindex: true,
 });
 
 /** Add approved partners here as { name, logo, url }. Never list a partner without written approval. */
@@ -18,7 +19,7 @@ const approvedPartners: { name: string; logo: string; url?: string }[] = [];
 export default function PartnersPage() {
   return (
     <>
-      <PageBanner eyebrow="Our partners" title="Growing through partnership" intro="Our business is built on relationships with African producers on one side and food businesses on the other." crumbs={[{ name: 'Our Partners', path: '/partners' }]} image={{ src: '/images/hero/hero-food-flatlay.webp', alt: '', position: 'object-[70%_50%]' }} />
+      <PageBanner eyebrow="Our partners" title="Growing through partnership" intro="Our business is built on relationships with African producers on one side and food businesses on the other." crumbs={[{ name: 'Our Partners', path: '/partners' }]} image={{ src: '/images/hero/lamza-hero-dried-fish-staples.webp', alt: '', position: 'object-[70%_50%]' }} />
       <section aria-labelledby="types" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site">
           <SectionHeading id="types" eyebrow="Who we partner with" title="Partnership opportunities" />

@@ -1,45 +1,45 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import { primaryCta } from '@/data/site';
 
 export function HeroSection() {
   return (
     <section aria-labelledby="hero-title" className="on-dark relative isolate overflow-hidden bg-navy text-white">
       {/* Photography: right side on desktop, blended into the navy ground */}
-      <div className="relative aspect-[16/10] w-full sm:aspect-[16/8] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[62.2%]">
+      <div className="relative aspect-[16/10] w-full sm:aspect-[16/8] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[60%]">
         <Image
-          src="/images/hero/hero-food-flatlay.webp"
-          alt="Lamza Foods dried catfish pouch surrounded by bowls of rice, beans, grains, ground spices, chillies, onion and garlic"
+          src="/images/hero/lamza-hero-dried-fish-staples.webp"
+          alt="Lamza Foods dried catfish pack surrounded by bowls of rice, beans, grains, ground spices, chillies, onion and garlic"
           fill
           priority
-          sizes="(min-width: 1024px) 62vw, 100vw"
-          className="object-cover object-[70%_50%] lg:object-left [mask-image:linear-gradient(to_bottom,black_70%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_0%,rgba(0,0,0,0.55)_9%,black_22%)]"
+          sizes="(min-width: 1024px) 60vw, 100vw"
+          className="object-cover object-[70%_50%] lg:object-left [mask-image:linear-gradient(to_bottom,black_70%,transparent)] lg:[mask-image:linear-gradient(to_right,transparent_0%,rgba(0,0,0,0.55)_10%,black_24%)]"
         />
       </div>
       <div className="container-site relative -mt-10 pb-12 lg:mt-0 lg:flex lg:min-h-[calc(367*var(--u))] lg:items-center lg:pb-0">
-        <div className="max-w-[560px] lg:max-w-[calc(400*var(--u))] lg:pt-[calc(10*var(--u))]">
+        <div className="max-w-[580px] lg:max-w-[calc(430*var(--u))] lg:py-[calc(28*var(--u))]">
+          <p className="eyebrow">African foods, sourced for Canadian shelves</p>
           <h1
             id="hero-title"
-            className="font-display text-[clamp(2.1rem,7.4vw,2.9rem)] font-bold leading-[1.1] tracking-[-0.012em] lg:text-[calc(39.5*var(--u))] lg:leading-[1.13]"
+            className="mt-3 font-display text-[clamp(1.95rem,6.6vw,2.6rem)] font-bold leading-[1.12] tracking-[-0.012em] lg:mt-[calc(10*var(--u))] lg:text-[calc(33*var(--u))] lg:leading-[1.14]"
           >
-            <span className="lg:block">Bringing Africa’s </span>
-            <span className="lg:block">finest foods to </span>
-            <span className="lg:block">
-              the world<span className="text-green-light lg:text-green">.</span>
-            </span>
+            Wholesale African dried fish and foods for Canadian businesses
+            <span aria-hidden="true" className="text-green-light lg:text-green">.</span>
           </h1>
-          <span aria-hidden="true" className="rule-green mt-5 lg:mt-[calc(16*var(--u))]" />
-          <p className="mt-5 max-w-[46ch] text-[16px] leading-[1.6] text-white/90 lg:mt-[calc(17*var(--u))] lg:max-w-[calc(330*var(--u))] lg:text-[max(13px,calc(12.4*var(--u)))] lg:leading-[1.62]">
-            Lamza Foods sources, processes and delivers high-quality African food products to retailers, wholesalers and
-            consumers across Canada and beyond.
+          <span aria-hidden="true" className="rule-green mt-5 lg:mt-[calc(14*var(--u))]" />
+          <p className="mt-5 max-w-[48ch] text-[16px] leading-[1.6] text-white/90 lg:mt-[calc(14*var(--u))] lg:max-w-[calc(390*var(--u))] lg:text-[max(13px,calc(12*var(--u)))] lg:leading-[1.6]">
+            Lamza Foods supplies traditional African foods, from dried and smoked fish to cassava flour and baobab powder, for
+            grocery stores, distributors and restaurants in Canada. Tell us what your customers ask for, and we’ll send you a
+            wholesale quote.
           </p>
-          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-[calc(22*var(--u))] lg:gap-[calc(15*var(--u))]">
-            <Link href="/products" className="btn btn-primary">
-              Explore our products
+          <div className="mt-7 flex flex-col gap-3 sm:flex-row lg:mt-[calc(20*var(--u))] lg:gap-[calc(14*var(--u))]">
+            <Link href={primaryCta.href} className="btn btn-primary">
+              {primaryCta.label}
               <ArrowRight aria-hidden="true" className="btn-arrow" />
             </Link>
-            <Link href="/become-a-partner" className="btn btn-outline-light">
-              Partner with us
+            <Link href="/products" className="btn btn-outline-light">
+              View our products
               <ArrowRight aria-hidden="true" className="btn-arrow" />
             </Link>
           </div>

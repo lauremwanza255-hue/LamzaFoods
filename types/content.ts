@@ -37,9 +37,17 @@ export type IconName =
   | 'tractor'
   | 'boxes'
   | 'briefcase'
-  | 'file-text';
+  | 'file-text'
+  | 'fish'
+  | 'tag'
+  | 'shopping-cart'
+  | 'chef-hat'
+  | 'shopping-basket'
+  | 'message-circle'
+  | 'link'
+  | 'map-pin';
 
-export type ProductCategorySlug = 'dried-fish' | 'flours-powders' | 'african-spices' | 'other-products';
+export type ProductCategorySlug = 'dried-fish' | 'flours-powders' | 'other-products';
 
 export type ProductCategory = {
   slug: ProductCategorySlug;
@@ -62,7 +70,10 @@ export type Product = {
   category: ProductCategorySlug;
   shortDescription: string;
   fullDescription: string[];
-  primaryImage: ProductImage;
+  /** null until a real photo exists; cards then show a branded "photo coming soon" tile. */
+  primaryImage: ProductImage | null;
+  /** Descriptive link text, e.g. "View dried chambo" (accessible, distinct per card). */
+  linkLabel: string;
   gallery: ProductImage[];
   /** Only shown when set. Leave null until confirmed by Lamza Foods. */
   countryOfOrigin: Claim | null;
@@ -83,6 +94,9 @@ export type Product = {
 };
 
 export type NewsCategory =
+  | 'Product Guides'
+  | 'For Retailers'
+  | 'Food & Culture'
   | 'Company Updates'
   | 'African Food'
   | 'Agriculture'
@@ -104,6 +118,9 @@ export type NewsArticle = {
   status: 'draft' | 'published';
   seoTitle?: string;
   seoDescription?: string;
+  /** Button label on the article card, e.g. "Read the Guide". */
+  cta?: string;
+  targetKeyword?: string;
 };
 
 export type InquiryType = 'contact' | 'product' | 'partnership' | 'wholesale' | 'quote';

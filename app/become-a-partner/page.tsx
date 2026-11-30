@@ -14,7 +14,7 @@ export const metadata: Metadata = pageMetadata({
 });
 
 const benefits: { icon: IconName; title: string; body: string }[] = [
-  { icon: 'leaf', title: 'Authentic African food products', body: 'Dried fish, flours, powders, spices and specialty foods your customers ask for.' },
+  { icon: 'leaf', title: 'Authentic African food products', body: 'Dried and smoked fish, cassava flour, baobab powder and dried caterpillars your customers ask for.' },
   { icon: 'briefcase', title: 'Business-oriented supply', body: 'Inquiries handled with wholesale quantities and repeat orders in mind.' },
   { icon: 'sprout', title: 'Product sourcing opportunities', body: 'Tell us what your market needs and we will look at what we can source.' },
   { icon: 'handshake', title: 'Reliable communication', body: 'One point of contact for questions, specifications and follow-up.' },
@@ -30,7 +30,7 @@ export default function BecomeAPartnerPage() {
         title="Let’s grow together."
         intro="Lamza Foods works with retailers, wholesalers, distributors, importers and food businesses that want to offer authentic African food products. Tell us about your business and what you need."
         crumbs={[{ name: 'Become a Partner', path: '/become-a-partner' }]}
-        image={{ src: '/images/hero/hero-food-flatlay.webp', alt: '', position: 'object-[70%_50%]' }}
+        image={{ src: '/images/hero/lamza-hero-dried-fish-staples.webp', alt: '', position: 'object-[70%_50%]' }}
       />
       <section aria-labelledby="benefits-heading" className="bg-white py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site">

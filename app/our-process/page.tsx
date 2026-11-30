@@ -62,7 +62,7 @@ export default function OurProcessPage() {
       </section>
       <section aria-label="Products in our process" className="bg-gray-soft/60 py-12">
         <div className="container-site grid grid-cols-2 gap-4 md:grid-cols-4">
-          {['dried-smoked-catfish', 'cassava-flour', 'baobab-powder', 'african-spices'].map((s) => (
+          {['dried-usipa', 'smoked-catfish', 'cassava-flour', 'baobab-powder'].map((s) => (
             <div key={s} className="relative aspect-[552/448] overflow-hidden rounded-md">
               <Image src={`/images/products/${s}.webp`} alt="" fill sizes="(min-width: 768px) 22vw, 46vw" className="object-cover" />
             </div>

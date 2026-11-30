@@ -2,15 +2,15 @@ import { expect, test } from '@playwright/test';
 
 test('mobile menu opens, locks scroll, expands products and closes on Escape', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('header').getByRole('link', { name: 'Become a Partner' })).toBeHidden();
+  await expect(page.locator('header').getByRole('link', { name: 'Request a Quote', exact: true })).toBeHidden();
   const toggle = page.getByRole('button', { name: 'Open menu' });
   await toggle.click();
   await expect(page.getByRole('button', { name: 'Close menu' })).toHaveAttribute('aria-expanded', 'true');
   expect(await page.evaluate(() => document.body.classList.contains('menu-open'))).toBe(true);
   const panel = page.locator('header nav[aria-label="Main"]').last();
   await panel.getByRole('button', { name: 'Products' }).click();
-  await expect(panel.getByRole('link', { name: 'African Spices' })).toBeVisible();
-  await expect(panel.getByRole('link', { name: 'Become a Partner' })).toBeVisible();
+  await expect(panel.getByRole('link', { name: 'Other Products' })).toBeVisible();
+  await expect(panel.getByRole('link', { name: 'Request a Wholesale Quote' })).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('button', { name: 'Open menu' })).toHaveAttribute('aria-expanded', 'false');
   expect(await page.evaluate(() => document.body.classList.contains('menu-open'))).toBe(false);

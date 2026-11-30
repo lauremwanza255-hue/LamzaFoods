@@ -5,7 +5,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = pageMetadata({ title: 'Documents', description: 'Company profile, product catalogue and product documents from Lamza Foods.', path: '/documents' });
+export const metadata: Metadata = pageMetadata({ title: 'Documents', description: 'Company profile, product catalogue and product documents from Lamza Foods.', path: '/documents', noindex: true });
 
 /** Add approved files to public/documents and list them here. */
 const documents: { title: string; description: string; file: string; size: string }[] = [];

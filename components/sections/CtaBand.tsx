@@ -3,10 +3,10 @@ import { ArrowRight } from 'lucide-react';
 
 /** Compact call to action used at the end of inner pages. */
 export function CtaBand({
-  title = 'Let’s grow together.',
-  body = 'We partner with retailers, distributors and businesses that share our commitment to quality and excellence.',
-  primary = { label: 'Become a partner', href: '/become-a-partner' },
-  secondary = { label: 'Request a quote', href: '/request-a-quote' },
+  title = 'Tell us what your customers are asking for',
+  body = 'Send us a few details about your business and the products you’re interested in. We’ll reply with pricing, pack options and lead times.',
+  primary = { label: 'Request a wholesale quote', href: '/request-a-quote' },
+  secondary = { label: 'Contact us', href: '/contact' },
 }: {
   title?: string;
   body?: string;

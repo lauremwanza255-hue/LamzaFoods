@@ -1,214 +1,181 @@
-import type { Product, ProductCategory, ProductCategorySlug } from '@/types/content';
+import type { Claim, Product, ProductCategory, ProductCategorySlug } from '@/types/content';
 
+/**
+ * Product catalogue, as confirmed by Lamza Foods on 30 November 2026
+ * (docs/content/Lamza_Foods_Homepage_Content.docx). Origins are confirmed.
+ * African spices were dropped from the range.
+ */
 export const categories: ProductCategory[] = [
   {
     slug: 'dried-fish',
-    name: 'Dried Fish',
-    navLabel: 'Dried Fish',
-    description: 'Traditionally dried and smoked fish used across African cuisines.',
+    name: 'Dried and Smoked Fish',
+    navLabel: 'Dried & Smoked Fish',
+    description: 'Chambo, usipa, kapenta and smoked catfish: the fish your customers already cook with, under the names they know.',
   },
   {
     slug: 'flours-powders',
-    name: 'Flours & Powders',
+    name: 'Flours and Powders',
     navLabel: 'Flours & Powders',
-    description: 'Milled staples and fruit powders for traditional and contemporary cooking.',
-  },
-  {
-    slug: 'african-spices',
-    name: 'African Spices',
-    navLabel: 'African Spices',
-    description: 'Whole and ground spices with the aromas of African kitchens.',
+    description: 'Cassava flour and baobab powder from Malawi for traditional staples, drinks and baking.',
   },
   {
     slug: 'other-products',
     name: 'Other Products',
     navLabel: 'Other Products',
-    description: 'Specialty foods from Africa’s diverse culinary heritage.',
+    description: 'Traditional Southern African foods, including dried caterpillars from Zambia.',
   },
 ];
 
 export const categoryBySlug = (slug: string) => categories.find((c) => c.slug === slug);
 
-const img = (slug: string, alt: string) => ({
-  src: `/images/products/${slug}.webp`,
-  alt,
-  width: 552,
-  height: 448,
-});
+const img = (slug: string, alt: string) => ({ src: `/images/products/${slug}.webp`, alt, width: 552, height: 448 });
+const origin = (country: string): Claim => ({ value: country, verified: true, source: 'Lamza Foods, 30 Nov 2026' });
+
+const base = {
+  gallery: [],
+  ingredients: null,
+  packagingOptions: null,
+  storage: null,
+  shelfLife: null,
+  allergens: null,
+  specifications: null,
+  verifiedClaims: [],
+  availability: 'available' as const,
+  wholesale: true,
+  featured: true,
+  copyStatus: 'approved' as const,
+};
+
+const quoteLine = 'Available wholesale. Request a quote for current pack sizes, minimum order and lead time.';
 
 /**
- * Initial catalogue: the six products from the homepage reference, in reference order.
- * Descriptions are draft catalogue copy. Fields left as null are not displayed;
- * product pages then say "Contact us for product specifications".
- * Never add prices, nutrition, allergen or regulatory claims without verified data.
+ * Seven confirmed products in homepage order. Copy comes from the content brief.
+ * Leave ingredients, packaging, storage, shelf life and allergens null until confirmed;
+ * product pages then say "Contact us for product specifications". Never add prices.
  */
 export const products: Product[] = [
   {
-    id: 'p-001',
-    slug: 'dried-smoked-catfish',
-    name: 'Dried & Smoked Catfish',
+    ...base,
+    id: 'p-chambo',
+    slug: 'dried-salted-chambo',
+    name: 'Dried Salted Chambo',
     category: 'dried-fish',
     shortDescription:
-      'Traditional dried and smoked catfish, offering the distinctive taste associated with authentic African cuisine.',
+      'Chambo is one of Malawi’s most valued fish. Salted and dried, it is cooked in stews and tomato-based relishes served with nsima.',
     fullDescription: [
-      'Traditional dried and smoked catfish, offering the distinctive taste associated with authentic African cuisine.',
-      'Smoked catfish is a familiar base for soups, stews and sauces in many West and Central African kitchens. Contact our team for available sizes, packaging and wholesale quantities.',
+      'Chambo is one of Malawi’s most valued fish. Salted and dried, it is cooked in stews and tomato-based relishes served with nsima.',
+      quoteLine,
     ],
-    primaryImage: img('dried-smoked-catfish', 'Whole dried and smoked catfish on a rustic wooden board with green leaves'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'Dried & Smoked Catfish | Lamza Foods',
+    primaryImage: null, // needs a photo: "Whole salted and dried chambo fish on a wooden board"
+    linkLabel: 'View dried chambo',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Dried Salted Chambo from Malawi | Wholesale | Lamza Foods',
     seoDescription:
-      'Traditional dried and smoked African catfish for retailers, wholesalers and distributors. Request a quote from Lamza Foods.',
-    copyStatus: 'draft',
+      'Wholesale dried salted chambo from Malawi for African grocers, distributors and restaurants in Canada. Request a quote from Lamza Foods.',
   },
   {
-    id: 'p-002',
-    slug: 'dried-lake-malawi-sardines-usipa',
-    name: 'Dried Lake Malawi Sardines (Usipa)',
+    ...base,
+    id: 'p-usipa',
+    slug: 'dried-usipa',
+    name: 'Dried Usipa (Lake Malawi Sardines)',
     category: 'dried-fish',
-    shortDescription: 'Small dried fish associated with Lake Malawi and traditional Malawian cuisine.',
+    shortDescription:
+      'Usipa are small sardines found only in Lake Malawi. Dried whole, they are fried crisp or simmered in a relish and eaten with nsima.',
     fullDescription: [
-      'Small dried fish associated with Lake Malawi and traditional Malawian cuisine.',
-      'Usipa are usually cooked whole with tomato and onion and served with nsima. Contact our team for available grades, packaging and wholesale quantities.',
+      'Usipa are small sardines found only in Lake Malawi. Dried whole, they are fried crisp or simmered in a relish and eaten with nsima.',
+      quoteLine,
     ],
-    primaryImage: img('dried-lake-malawi-sardines-usipa', 'Small dried Lake Malawi sardines (usipa) piled in a round bowl'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'Dried Lake Malawi Sardines (Usipa) | Lamza Foods',
+    primaryImage: img('dried-usipa', 'Small dried usipa sardines from Lake Malawi in a bowl'),
+    linkLabel: 'View dried usipa',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Dried Usipa (Lake Malawi Sardines) | Wholesale | Lamza Foods',
     seoDescription:
-      'Dried Lake Malawi sardines (usipa) for African food retailers and wholesalers in Canada and beyond. Request a quote.',
-    copyStatus: 'draft',
+      'Wholesale dried usipa, the small sardines of Lake Malawi, for grocers, distributors and restaurants in Canada. Request a quote.',
   },
   {
-    id: 'p-003',
+    ...base,
+    id: 'p-kapenta',
+    slug: 'dried-kapenta',
+    name: 'Dried Kapenta',
+    category: 'dried-fish',
+    shortDescription:
+      'Kapenta are small freshwater sardines, popular in Zambia, Zimbabwe and Mozambique, where ours are caught. Dried whole, they are fried or stewed and eaten with nsima or sadza.',
+    fullDescription: [
+      'Kapenta are small freshwater sardines, popular in Zambia, Zimbabwe and Mozambique, where ours are caught. Dried whole, they are fried or stewed and eaten with nsima or sadza.',
+      quoteLine,
+    ],
+    primaryImage: null, // needs a photo: "Bowl of small dried kapenta sardines"
+    linkLabel: 'View dried kapenta',
+    countryOfOrigin: origin('Mozambique'),
+    seoTitle: 'Dried Kapenta from Mozambique | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale dried kapenta from Mozambique for African grocers, distributors and restaurants in Canada. Request a quote.',
+  },
+  {
+    ...base,
+    id: 'p-catfish',
+    slug: 'smoked-catfish',
+    name: 'Smoked Catfish',
+    category: 'dried-fish',
+    shortDescription: 'Firm, smoky and full of flavour, smoked catfish deepens soups and stews such as egusi and pepper soup.',
+    fullDescription: [
+      'Firm, smoky and full of flavour, smoked catfish deepens soups and stews such as egusi and pepper soup.',
+      quoteLine,
+    ],
+    primaryImage: img('smoked-catfish', 'Pieces of smoked catfish with dark, glossy skin'),
+    linkLabel: 'View smoked catfish',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Smoked Catfish from Malawi | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale smoked catfish from Malawi for African grocers, distributors and restaurants in Canada. Request a quote.',
+  },
+  {
+    ...base,
+    id: 'p-cassava',
     slug: 'cassava-flour',
     name: 'Cassava Flour',
     category: 'flours-powders',
-    shortDescription:
-      'Finely milled cassava flour suitable for a variety of traditional and contemporary food preparations.',
-    fullDescription: [
-      'Finely milled cassava flour suitable for a variety of traditional and contemporary food preparations.',
-      'Cassava flour is used for swallows such as fufu and ugali as well as for baking. Contact our team for available pack sizes and wholesale quantities.',
-    ],
-    primaryImage: img('cassava-flour', 'White cassava flour in a wooden bowl beside cut cassava roots'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'Cassava Flour | Lamza Foods',
-    seoDescription: 'Finely milled African cassava flour for retail and wholesale supply. Request a quote from Lamza Foods.',
-    copyStatus: 'draft',
+    shortDescription: 'Milled from dried cassava root and used to make fufu, kondowole and other staple dishes.',
+    fullDescription: ['Milled from dried cassava root and used to make fufu, kondowole and other staple dishes.', quoteLine],
+    primaryImage: img('cassava-flour', 'Bowl of white cassava flour beside a cassava root'),
+    linkLabel: 'View cassava flour',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Cassava Flour from Malawi | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale cassava flour from Malawi for fufu and kondowole, supplied to grocers and restaurants in Canada. Request a quote.',
   },
   {
-    id: 'p-004',
+    ...base,
+    id: 'p-baobab',
     slug: 'baobab-powder',
     name: 'Baobab Powder',
     category: 'flours-powders',
     shortDescription:
-      'Natural powder derived from baobab fruit, suitable for beverages, smoothies and a range of culinary applications.',
+      'Made from the dried pulp of the baobab fruit, with a tart, citrus-like taste. Stirred into drinks, porridge and baking.',
     fullDescription: [
-      'Natural powder derived from baobab fruit, suitable for beverages, smoothies and a range of culinary applications.',
-      'The pulp of the baobab fruit dries naturally inside its shell and is milled into a fine, tangy powder. Contact our team for available pack sizes and wholesale quantities.',
+      'Made from the dried pulp of the baobab fruit, with a tart, citrus-like taste. Stirred into drinks, porridge and baking.',
+      quoteLine,
     ],
-    primaryImage: img('baobab-powder', 'Beige baobab fruit powder in a bowl surrounded by baobab pods'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'Baobab Powder | Lamza Foods',
-    seoDescription: 'Baobab fruit powder for beverages and cooking, supplied to retailers and wholesalers. Request a quote.',
-    copyStatus: 'draft',
+    primaryImage: img('baobab-powder', 'Pale baobab powder next to an open baobab fruit'),
+    linkLabel: 'View baobab powder',
+    countryOfOrigin: origin('Malawi'),
+    seoTitle: 'Baobab Powder from Malawi | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale baobab powder from Malawi for grocers, distributors and food businesses in Canada. Request a quote.',
   },
   {
-    id: 'p-005',
-    slug: 'african-spices',
-    name: 'African Spices',
-    category: 'african-spices',
-    shortDescription: 'A selection of African spices offering distinctive aromas, flavours and culinary traditions.',
-    fullDescription: [
-      'A selection of African spices offering distinctive aromas, flavours and culinary traditions.',
-      'Ask our team which whole and ground spices are currently available and in which pack sizes.',
-    ],
-    primaryImage: img('african-spices', 'Bowls of ground African spices with dried red chillies, seen from above'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'African Spices | Lamza Foods',
-    seoDescription: 'Whole and ground African spices for retail and wholesale supply in Canada and beyond. Request a quote.',
-    copyStatus: 'draft',
-  },
-  {
-    id: 'p-006',
-    slug: 'edible-dried-caterpillars',
-    name: 'Edible Dried Caterpillars',
+    ...base,
+    id: 'p-caterpillars',
+    slug: 'dried-caterpillars',
+    name: 'Dried Caterpillars',
     category: 'other-products',
-    shortDescription: 'Traditional edible dried caterpillars representing Africa’s diverse culinary heritage.',
+    shortDescription:
+      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
     fullDescription: [
-      'Traditional edible dried caterpillars representing Africa’s diverse culinary heritage.',
-      'Dried caterpillars are rehydrated and cooked in stews or fried with onion and tomato. Contact our team for availability and wholesale quantities.',
+      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
+      quoteLine,
     ],
-    primaryImage: img('edible-dried-caterpillars', 'Edible dried caterpillars in a wooden bowl'),
-    gallery: [],
-    countryOfOrigin: null,
-    ingredients: null,
-    packagingOptions: null,
-    storage: null,
-    shelfLife: null,
-    allergens: null,
-    specifications: null,
-    verifiedClaims: [],
-    availability: 'on-request',
-    wholesale: true,
-    featured: true,
-    seoTitle: 'Edible Dried Caterpillars | Lamza Foods',
-    seoDescription: 'Traditional edible dried caterpillars from Africa for specialty retailers and wholesalers. Request a quote.',
-    copyStatus: 'draft',
+    primaryImage: img('dried-caterpillars', 'Bowl of dried caterpillars from Zambia'),
+    linkLabel: 'View dried caterpillars',
+    countryOfOrigin: origin('Zambia'),
+    seoTitle: 'Dried Caterpillars from Zambia | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale dried caterpillars from Zambia, a traditional Southern African food, for specialty grocers in Canada. Request a quote.',
   },
 ];
 
@@ -219,4 +186,11 @@ export const relatedProducts = (product: Product, limit = 3) => {
   const same = products.filter((p) => p.category === product.category && p.slug !== product.slug);
   const others = products.filter((p) => p.category !== product.category);
   return [...same, ...others].slice(0, limit);
+};
+
+/** Old product URLs that now redirect (see next.config.ts). */
+export const productRedirects: Record<string, string> = {
+  'dried-smoked-catfish': 'smoked-catfish',
+  'dried-lake-malawi-sardines-usipa': 'dried-usipa',
+  'edible-dried-caterpillars': 'dried-caterpillars',
 };

@@ -6,7 +6,7 @@ import { CtaBand } from '@/components/sections/CtaBand';
 import { faqGroups } from '@/data/faqs';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = pageMetadata({ title: 'Frequently Asked Questions', description: 'Answers to common questions about Lamza Foods products, wholesale inquiries, partnerships, packaging, shipping and specifications.', path: '/faqs' });
+export const metadata: Metadata = pageMetadata({ title: 'Frequently Asked Questions', description: 'Answers to common questions about Lamza Foods products, wholesale inquiries, partnerships, packaging, shipping and specifications.', path: '/faqs', noindex: true });
 
 export default function FaqsPage() {
   return (

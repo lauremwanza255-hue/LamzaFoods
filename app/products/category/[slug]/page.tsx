@@ -23,7 +23,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const c = categoryBySlug(slug);
   if (!c) notFound();
-  const first = products.find((p) => p.category === c.slug);
+  const first = products.find((p) => p.category === c.slug && p.primaryImage);
   return (
     <>
       <PageBanner
@@ -34,7 +34,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
           { name: 'Products', path: '/products' },
           { name: c.name, path: `/products/category/${c.slug}` },
         ]}
-        image={first ? { src: first.primaryImage.src, alt: '' } : undefined}
+        image={first?.primaryImage ? { src: first.primaryImage.src, alt: '' } : undefined}
       />
       <section aria-label={`${c.name} products`} className="bg-white py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site">

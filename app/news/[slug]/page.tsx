@@ -55,9 +55,13 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             <Image src={a.featuredImage.src} alt={a.featuredImage.alt} fill priority sizes="(min-width: 1024px) 720px, 100vw" className="object-cover" />
           </div>
           <div className="mt-8 space-y-5 font-sans text-[17px] leading-[1.75] text-[#2d3550]">
-            {a.content.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+            {a.content.length ? (
+              a.content.map((p) => <p key={p}>{p}</p>)
+            ) : (
+              <p className="rounded-sm bg-gray-soft px-4 py-3 text-[16px] text-navy">
+                {a.excerpt} <strong>This article is planned and has not been written yet.</strong>
+              </p>
+            )}
           </div>
           <div className="mt-10 border-t border-line pt-6">
             <ShareLinks url={url} title={a.title} />

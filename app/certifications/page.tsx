@@ -4,7 +4,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = pageMetadata({ title: 'Certifications', description: 'Verified certifications and supporting documents for Lamza Foods products.', path: '/certifications' });
+export const metadata: Metadata = pageMetadata({ title: 'Certifications', description: 'Verified certifications and supporting documents for Lamza Foods products.', path: '/certifications', noindex: true });
 
 /** Only add certifications that Lamza Foods holds and can document (name, issuer, scope, valid until, file). */
 const certifications: { name: string; issuer: string; scope: string; validUntil: string; file?: string }[] = [];

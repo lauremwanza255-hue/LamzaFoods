@@ -8,7 +8,8 @@ shopping cart or checkout.
 
 - `docs/CONTENT-VERIFICATION.md`: everything Lamza Foods must confirm before launch
 - `docs/TEST-REPORT.md`: functional, accessibility, performance and visual test results
-- `docs/visual-qa/`: homepage compared with the supplied reference, and screenshots at each breakpoint
+- `docs/content/Lamza_Foods_Homepage_Content.docx`: the homepage content brief the current copy follows
+- `docs/visual-qa/`: homepage screenshots at each breakpoint
 
 ## Quick start
 
@@ -76,12 +77,13 @@ Secrets are only read on the server. The service-role key is never sent to the b
 app/                 routes (App Router), API route, sitemap, robots, icons, fonts
 components/
   layout/            Header (desktop dropdown + mobile menu), Footer, BrandLogo
-  homepage/          Hero, TrustBar, FeaturedProducts, About, StatisticsGrid, Benefits, PartnershipBanner
+  homepage/          Hero, ValuePropositions, FeaturedProducts, WhoWeServe, WhyChoose, About,
+                     StatisticsGrid, HowOrderingWorks, NewsInsights (published only), FinalCta
   products/          ProductCard, ProductCatalogue (search + filters), ProductGallery
   forms/             ContactForm, PartnershipForm, QuoteRequestForm, fields, FormShell, useInquiry
   sections/          CtaBand, FeatureGrid, FAQAccordion, NewsCard, ShareLinks, Prose, notices
   ui/                Icon, PageBanner, Breadcrumbs, SectionHeading, EmptyState, Alert, JsonLd
-data/                site settings, products, markets, FAQs, news (all editable content)
+data/                site settings, products, segments (Who We Serve), FAQs, news (all editable content)
 lib/                 config flags, SEO helpers, inquiry schema/delivery/rate limit
 types/               content models
 public/brand/        logo-primary/dark (svg+png), brand-icon, brand-pattern, favicons
@@ -114,22 +116,24 @@ docs/                verification checklist, test report, Supabase schema, visua
 ## Photography
 
 **Photo sources.** The build environment could not reach any stock or image-generation service,
-so every photograph comes from the supplied artwork:
+so the photographs come from the supplied mock-ups:
 
-| Photo | Source |
-|---|---|
-| Hero, six products, farmland, handshake | Cropped from the homepage reference (1024×1536) |
-| Farmland | The baked-in "Quality you can trust" panel was removed by mirroring the crop rows |
-| Three packaging mock-ups (About page) | Cropped from the brand guide |
+- Usipa, smoked catfish, cassava flour, baobab powder and caterpillars are cropped from the
+  homepage reference and upscaled 4× with ESRGAN.
+- The hero is cropped from the same reference. Its printed pack claims were removed; the original
+  crop is kept at `assets-src/crops/hero-with-pack-claims.png`.
+- The farmland photo in the About section is a crop as well. The brief asks for it to be replaced.
 
-**Upscaling.** Products, handshake and farmland were upscaled 4× with ESRGAN (UpscalerJS, MIT).
-The hero was resized with Lanczos. `assets-src/image-build-report.json` lists the source of each
-file.
+**Photos still missing.**
 
-**What this means.** These images look right but are soft on large and high-density screens.
-To replace them, put the original full-resolution files in `assets-src/originals/` with the same
-names (e.g. `hero.jpg`, `cassava-flour.jpg`, `farmland.jpg`) and run `npm run images:build`.
-Originals take priority automatically.
+- **Chambo and kapenta** have no photo yet. Their cards show a branded "Photo coming soon" tile
+  (`components/products/PhotoPlaceholder.tsx`) rather than a stand-in of another fish.
+- To add one, save `assets-src/originals/dried-salted-chambo.jpg` (or `dried-kapenta.jpg`), add
+  the name to the list in `scripts/build-images.mjs`, set `primaryImage` in `data/products.ts`,
+  and run `npm run images:build`.
+
+**Replacing the other photos.** Put the full-resolution originals in `assets-src/originals/` with
+the same names and run `npm run images:build`. Originals take priority automatically.
 
 ## Deployment (Vercel)
 
@@ -146,6 +150,8 @@ The app also runs on any Node 20+ host with `npm run build && npm start`.
 ## Remaining configuration
 
 - Delivery credentials (Supabase and/or Resend). Until these are set, forms correctly report that inquiries were not sent.
+- Phone number and caterpillar species / CFIA confirmation (both block launch; see the checklist).
+- Chambo and kapenta photos; real hero and About photos.
 - Verified phone, email, social URLs and production domain.
 - Original vector logo files and high-resolution photography.
 - Verification of every item in `docs/CONTENT-VERIFICATION.md`.

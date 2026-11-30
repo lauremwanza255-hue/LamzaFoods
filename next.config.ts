@@ -30,6 +30,21 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
     deviceSizes: [390, 640, 768, 1024, 1280, 1440, 1920],
   },
+  /** Old URLs from the first version of the site (product renames, Markets → Who We Serve). */
+  async redirects() {
+    return [
+      { source: '/products/dried-smoked-catfish', destination: '/products/smoked-catfish', permanent: true },
+      { source: '/products/dried-lake-malawi-sardines-usipa', destination: '/products/dried-usipa', permanent: true },
+      { source: '/products/edible-dried-caterpillars', destination: '/products/dried-caterpillars', permanent: true },
+      { source: '/products/african-spices', destination: '/products', permanent: true },
+      { source: '/products/category/african-spices', destination: '/products', permanent: true },
+      { source: '/markets', destination: '/who-we-serve', permanent: true },
+      { source: '/markets/canada', destination: '/who-we-serve', permanent: true },
+      { source: '/markets/retail', destination: '/who-we-serve/retailers', permanent: true },
+      { source: '/markets/wholesale', destination: '/who-we-serve/distributors', permanent: true },
+      { source: '/markets/export', destination: '/who-we-serve/distributors', permanent: true },
+    ];
+  },
   async headers() {
     return [{ source: '/(.*)', headers: securityHeaders }];
   },

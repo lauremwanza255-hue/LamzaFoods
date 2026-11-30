@@ -11,13 +11,38 @@ production build (`next build && next start`).
 | Types | `npm run typecheck` | Pass |
 | Production build | `npm run build` | Pass. 39 routes, 34 prerendered; ~111 kB first-load JS on most pages |
 | Unit tests | `npm test` | **17/17 pass** |
-| End-to-end tests | `npm run test:e2e` | **53/53 pass** (desktop Chromium + Pixel 7 emulation) |
+| End-to-end tests | `npm run test:e2e` | **59/59 pass** (desktop Chromium + Pixel 7 emulation) |
 | Accessibility (axe, WCAG 2.2 AA tags) | in e2e | 0 serious/critical violations on 14 key pages |
 | Lighthouse | see below | Accessibility 100, Best practices 100, SEO 100 (indexing on) |
 
 Firefox and WebKit are not installed in this environment, so cross-browser runs were **not**
 performed. Run `npx playwright install firefox webkit` and add the projects to
 `playwright.config.ts` to cover them.
+
+## Homepage content update (30 November 2026)
+
+The homepage was rebuilt to `docs/content/Lamza_Foods_Homepage_Content.docx`. New and updated
+end-to-end tests check that:
+
+- the nine sections appear in the brief's order, with News & Insights hidden until an article
+  is published;
+- the seven confirmed products appear in order;
+- none of the removed claims appear on the page: African Spices, 100%, 50+, Nutritious, and the
+  placeholder phone number;
+- the hero leads to the quote form and the catalogue;
+- chambo and kapenta show the "Photo coming soon" tile with their origin and their own link text;
+- Who We Serve links preselect the business type on the quote form;
+- the footer shows only confirmed contact details, with no phone and no social icons, and the
+  Lamza Global Holdings Inc. copyright;
+- old product and Markets URLs redirect permanently (308) to their new pages;
+- Organization, WebSite and Product JSON-LD are correct, with Product carrying origin and no price;
+- placeholder pages are `noindex`.
+
+The section-height comparison with the original 1024 px mock-up further down this report applies
+to the first build. The new brief deliberately changes the homepage structure (nine sections
+instead of eight), so the page no longer tracks that mock-up section by section. The brand system,
+header, hero layout and navy and white rhythm are unchanged. Current screenshots at 1440, 1024,
+768 and 390 px are in `docs/visual-qa/`.
 
 ## Unit tests (Vitest)
 

@@ -40,9 +40,9 @@ export default async function ContactPage({ searchParams }: { searchParams: Prom
               <ul className="mt-3 divide-y divide-line">
                 {[
                   { label: 'Request a quote', href: '/request-a-quote' },
-                  { label: 'Become a partner', href: '/become-a-partner' },
-                  { label: 'Wholesale supply', href: '/markets/wholesale' },
-                  { label: 'Export inquiries', href: '/markets/export' },
+                  { label: 'Explore a partnership', href: '/become-a-partner' },
+                  { label: 'Who we serve', href: '/who-we-serve' },
+                  { label: 'Browse products', href: '/products' },
                 ].map((l) => (
                   <li key={l.href}>
                     <Link href={l.href} className="flex min-h-[44px] items-center justify-between py-2 text-[15px] font-medium text-navy hover:text-green">

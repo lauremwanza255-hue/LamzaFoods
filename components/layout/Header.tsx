@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { ArrowRight, ChevronDown, Menu, X } from 'lucide-react';
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
-import { mainNav } from '@/data/site';
+import { mainNav, primaryCta } from '@/data/site';
 import { BrandLogo } from './BrandLogo';
 
 function isActive(pathname: string, href: string) {
@@ -224,8 +224,8 @@ function MobileNavigation({ pathname }: { pathname: string }) {
               ),
             )}
           </ul>
-          <Link href="/become-a-partner" className="btn btn-primary mt-6 w-full">
-            Become a Partner
+          <Link href={primaryCta.href} className="btn btn-primary mt-6 w-full">
+            {primaryCta.label}
             <ArrowRight aria-hidden="true" className="btn-arrow" />
           </Link>
         </nav>
@@ -259,8 +259,8 @@ export function Header() {
             )}
           </ul>
         </nav>
-        <Link href="/become-a-partner" className="btn btn-primary btn-sm hidden lg:inline-flex">
-          Become a Partner
+        <Link href={primaryCta.href} className="btn btn-primary btn-sm hidden lg:inline-flex">
+          {primaryCta.short}
         </Link>
         <MobileNavigation pathname={pathname} />
       </div>

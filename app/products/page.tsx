@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'African Food Products',
   description:
-    'Browse the Lamza Foods catalogue of African food products: dried fish, cassava flour, baobab powder, African spices and specialty foods for retail and wholesale.',
+    'Wholesale African dried fish and staples from Malawi, Mozambique and Zambia: chambo, usipa, kapenta, smoked catfish, cassava flour, baobab powder and dried caterpillars.',
   path: '/products',
 });
 
@@ -17,10 +17,10 @@ export default function ProductsPage() {
     <>
       <PageBanner
         eyebrow="Our products"
-        title="Authentic African food products"
-        intro="Dried fish, flours, powders, spices and specialty foods for retailers, wholesalers and distributors. Ask us for specifications, pack sizes and wholesale quantities."
+        title="Traditional African dried fish and staples"
+        intro="Traditional African dried fish and staples from Malawi, Mozambique and Zambia, available wholesale to Canadian grocers, distributors and restaurants. Request a quote for current pack sizes."
         crumbs={[{ name: 'Products', path: '/products' }]}
-        image={{ src: '/images/products/african-spices.webp', alt: '' }}
+        image={{ src: '/images/products/dried-usipa.webp', alt: '' }}
       />
       <section aria-label="Product catalogue" className="bg-white py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site">

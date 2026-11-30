@@ -6,8 +6,8 @@ export const faqGroups: { title: string; items: { q: string; a: string }[] }[] =
   {
     title: 'Products',
     items: [
-      { q: 'Which products does Lamza Foods offer?', a: 'Our current catalogue includes dried and smoked catfish, dried Lake Malawi sardines (usipa), cassava flour, baobab powder, African spices and edible dried caterpillars. The range is growing; contact us if you are looking for a product we do not list.' },
-      { q: 'Where do your products come from?', a: 'Our products are sourced from African producers. Origin details for each product are available on request until they are published on the product pages.' },
+      { q: 'Which products does Lamza Foods offer?', a: 'Dried salted chambo, dried usipa (Lake Malawi sardines), dried kapenta, smoked catfish, cassava flour, baobab powder and dried caterpillars. Looking for something else? Tell us what your customers ask for.' },
+      { q: 'Where do your products come from?', a: 'Our chambo, usipa, smoked catfish, cassava flour and baobab powder come from Malawi, our kapenta from Mozambique, and our dried caterpillars from Zambia.' },
     ],
   },
   {

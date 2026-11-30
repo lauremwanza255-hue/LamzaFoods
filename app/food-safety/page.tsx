@@ -6,7 +6,7 @@ import { DraftNotice } from '@/components/sections/DraftNotice';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = pageMetadata({ title: 'Food Safety', description: 'How Lamza Foods approaches food safety, traceability and product information.', path: '/food-safety' });
+export const metadata: Metadata = pageMetadata({ title: 'Food Safety', description: 'How Lamza Foods approaches food safety, traceability and product information.', path: '/food-safety', noindex: true });
 
 export default function FoodSafetyPage() {
   return (

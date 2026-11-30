@@ -4,7 +4,7 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { pageMetadata } from '@/lib/seo';
 
-export const metadata: Metadata = pageMetadata({ title: 'Careers', description: 'Careers at Lamza Foods. See current vacancies or get in touch.', path: '/careers' });
+export const metadata: Metadata = pageMetadata({ title: 'Careers', description: 'Careers at Lamza Foods. See current vacancies or get in touch.', path: '/careers', noindex: true });
 
 /** Add confirmed vacancies here. */
 const vacancies: { title: string; location: string; type: string; href: string }[] = [];

@@ -6,10 +6,12 @@ import { categoryBySlug, productBySlug, products, relatedProducts } from '@/data
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs';
 import { ProductGallery } from '@/components/products/ProductGallery';
 import { ProductCard } from '@/components/products/ProductCard';
+import { PhotoPlaceholder } from '@/components/products/PhotoPlaceholder';
+import { JsonLd } from '@/components/ui/JsonLd';
 import { CtaBand } from '@/components/sections/CtaBand';
 import { DraftNotice } from '@/components/sections/DraftNotice';
 import { showClaim } from '@/lib/config';
-import { pageMetadata } from '@/lib/seo';
+import { pageMetadata, productJsonLd } from '@/lib/seo';
 
 export const dynamicParams = false;
 
@@ -21,7 +23,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = productBySlug(slug);
   if (!p) return {};
-  return pageMetadata({ title: p.seoTitle.replace(' | Lamza Foods', ''), description: p.seoDescription, path: `/products/${p.slug}`, image: p.primaryImage.src });
+  return pageMetadata({ title: p.seoTitle.replace(' | Lamza Foods', ''), description: p.seoDescription, path: `/products/${p.slug}`, ...(p.primaryImage ? { image: p.primaryImage.src } : {}) });
 }
 
 const availabilityLabel = { available: 'Available', 'on-request': 'Available on request', 'coming-soon': 'Coming soon' };
@@ -57,7 +59,13 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             ]}
           />
           <div className="mt-6 grid gap-10 lg:mt-[calc(20*var(--u))] lg:grid-cols-2 lg:gap-[calc(44*var(--u))]">
-            <ProductGallery images={[p.primaryImage, ...p.gallery]} name={p.name} />
+            {p.primaryImage ? (
+              <ProductGallery images={[p.primaryImage, ...p.gallery]} name={p.name} />
+            ) : (
+              <div className="aspect-[552/448] overflow-hidden rounded-md">
+                <PhotoPlaceholder />
+              </div>
+            )}
             <div>
               {p.copyStatus === 'draft' && <DraftNotice>product description is draft catalogue copy.</DraftNotice>}
               <p className="eyebrow">
@@ -92,7 +100,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 ))}
               </dl>
 
-              {details.length === 0 && (
+              {!details.some((d) => d.label !== 'Origin') && (
                 <p className="mt-5 flex gap-3 rounded-sm bg-gray-soft px-4 py-3 text-[16px] text-navy">
                   <Info aria-hidden="true" className="mt-0.5 size-5 shrink-0 text-green" />
                   <span>
@@ -134,6 +142,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
       <CtaBand />
+      <JsonLd data={productJsonLd(p)} />
     </>
   );
 }

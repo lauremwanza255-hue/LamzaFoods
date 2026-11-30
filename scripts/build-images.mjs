@@ -37,16 +37,11 @@ async function build(name, outRel, width, { quality = 82, sharpen = true, height
 }
 
 const report = [];
-report.push(await build('hero', 'hero/hero-food-flatlay.webp', 1400));
+report.push(await build('hero', 'hero/lamza-hero-dried-fish-staples.webp', 1400));
 
-const products = [
-  'dried-smoked-catfish',
-  'dried-lake-malawi-sardines-usipa',
-  'cassava-flour',
-  'baobab-powder',
-  'african-spices',
-  'edible-dried-caterpillars',
-];
+// Products with photos. Chambo and kapenta have none yet: add assets-src/originals/dried-salted-chambo.jpg
+// and dried-kapenta.jpg, list them here, and set primaryImage in data/products.ts.
+const products = ['dried-usipa', 'smoked-catfish', 'cassava-flour', 'baobab-powder', 'dried-caterpillars'];
 for (const p of products) report.push(await build(p, `products/${p}.webp`, 552, { height: 448 }));
 
 report.push(await build('farmland', 'agriculture/african-farmland-sunrise.webp', 1200));

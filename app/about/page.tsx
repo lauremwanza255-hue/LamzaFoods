@@ -11,7 +11,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'About Us',
   description:
-    'Lamza Foods connects African food producers with global markets, supplying authentic African food products to retailers, wholesalers and consumers in Canada and beyond.',
+    'Lamza Foods, operated by Lamza Global Holdings Inc., supplies traditional African dried fish and staples from Malawi, Mozambique and Zambia to Canadian businesses.',
   path: '/about',
 });
 
@@ -20,51 +20,63 @@ export default function AboutPage() {
     <>
       <PageBanner
         eyebrow="About Lamza Foods"
-        title="Rooted in Africa. Committed to quality."
-        intro="We connect African food producers with international markets by sourcing, processing and supplying authentic, high-quality African food products."
+        title="Rooted in Africa. Serving Canada."
+        intro="Familiar food from home, on Canadian shelves."
         crumbs={[{ name: 'About Us', path: '/about' }]}
         image={{ src: '/images/agriculture/african-farmland-sunrise.webp', alt: '' }}
       />
 
-      <section aria-labelledby="overview" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
+      <section aria-labelledby="story" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site grid items-center gap-10 lg:grid-cols-2 lg:gap-[calc(48*var(--u))]">
           <div>
-            <SectionHeading id="overview" eyebrow="Who we are" title="A bridge between African producers and global markets" />
+            <SectionHeading id="story" eyebrow="Our story" title="Starting with the fish African kitchens rely on" />
             <div className="mt-5 space-y-4 text-[16px] leading-[1.7] text-ink-2">
               <p>
-                Lamza Foods is a food sourcing and distribution company focused on African food products for Canadian and
-                international markets. We work with producers and suppliers to bring authentic products to retailers,
-                wholesalers, food businesses and households.
+                Lamza Foods is operated by Lamza Global Holdings Inc. Our roots are in Africa, and our market is Canada. We
+                started with dried and smoked fish from Malawi and Mozambique because they are everyday ingredients in many
+                African kitchens, and we want them to be easy for Canadian stores and restaurants to stock.
               </p>
               <p>
-                The bridge in our logo says what we do: connect the richness of African agriculture with the people and
-                businesses who want it, wherever they are.
+                Our range now includes cassava flour and baobab powder, also from Malawi, and dried caterpillars from Zambia.
+                Over time, we plan to add more and serve buyers beyond Canada, growing only as fast as we can supply well.
               </p>
             </div>
           </div>
           <div className="relative aspect-[4/3] overflow-hidden rounded-md">
-            <Image src="/images/hero/hero-food-flatlay.webp" alt="Bowls of rice, beans, grains, spices and chillies around a Lamza Foods pouch" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover object-[65%_50%]" />
+            <Image src="/images/products/dried-usipa.webp" alt="Small dried usipa sardines from Lake Malawi in a bowl" fill sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
           </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="figures" className="on-dark bg-navy py-14 text-white lg:py-[calc(40*var(--u))]">
+        <div className="container-site grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
+          <div>
+            <p className="eyebrow">Where our products come from</p>
+            <h2 id="figures" className="title-section mt-2 lg:text-[calc(25*var(--u))]">Sourced in Malawi, Mozambique and Zambia</h2>
+            <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.7] text-white/88">
+              Chambo, usipa, smoked catfish, cassava flour and baobab powder from Malawi. Kapenta from Mozambique. Dried
+              caterpillars from Zambia.
+            </p>
+          </div>
+          <StatisticsGrid />
         </div>
       </section>
 
       <section aria-labelledby="mission" className="bg-gray-soft/60 py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site">
-          <DraftNotice>mission, vision and values are proposed marketing drafts.</DraftNotice>
+          <DraftNotice>mission, vision and values are proposed drafts for Lamza Foods to approve.</DraftNotice>
           <div className="grid gap-6 md:grid-cols-2">
             <article className="rounded-md border-t-4 border-green bg-white p-7">
-              <p className="eyebrow">Our mission</p>
-              <h2 id="mission" className="sr-only">Mission and vision</h2>
+              <h2 id="mission" className="eyebrow">Our mission</h2>
               <p className="mt-3 font-display text-[20px] leading-[1.45] text-navy">
-                To connect African producers with global markets by delivering authentic, nutritious and high-quality African
-                food products through responsible sourcing, reliable supply and trusted partnerships.
+                To make the traditional African foods our customers grew up with easy for Canadian businesses to stock, with
+                clear product details and honest answers about what we can supply.
               </p>
             </article>
             <article className="rounded-md border-t-4 border-navy bg-white p-7">
-              <p className="eyebrow">Our vision</p>
+              <h2 className="eyebrow">Our vision</h2>
               <p className="mt-3 font-display text-[20px] leading-[1.45] text-navy">
-                To become a trusted international African food brand, connecting the richness of African agriculture with
-                consumers and businesses worldwide.
+                A trusted supplier of African staples in Canada, and in time beyond, growing only as fast as we can supply well.
               </p>
             </article>
           </div>
@@ -73,66 +85,18 @@ export default function AboutPage() {
 
       <section aria-labelledby="values" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site">
-          <SectionHeading id="values" eyebrow="Core values" title="What guides our work" />
+          <SectionHeading id="values" eyebrow="How we work" title="What buyers can expect from us" />
           <div className="mt-10">
             <FeatureGrid
               items={[
-                { icon: 'badge-check', title: 'Quality', body: 'We hold every product to clear quality expectations before it reaches a customer.' },
-                { icon: 'leaf', title: 'Authenticity', body: 'We supply foods as they are known and cooked across Africa.' },
-                { icon: 'shield-check', title: 'Integrity', body: 'We are honest about what we offer and what we can deliver.' },
-                { icon: 'sprout', title: 'Sustainability', body: 'We aim for sourcing that respects producers, communities and land.' },
-                { icon: 'truck', title: 'Reliability', body: 'We plan supply so partners can count on us.' },
-                { icon: 'handshake', title: 'Partnership', body: 'We build long-term relationships with producers and buyers.' },
+                { icon: 'fish', title: 'Familiar products', body: 'The fish and staples your customers grew up with, under the names they use.' },
+                { icon: 'tag', title: 'Plain dealing', body: 'Clear product details, honest answers on sourcing and quotes before commitment.' },
+                { icon: 'clipboard-check', title: 'Trade-first', body: 'Built for buyers who order by the case: quotes, lead times and consistency.' },
+                { icon: 'sprout', title: 'Room to grow', body: 'Fish first, with flours, powders and more alongside, adding products as demand is proven.' },
               ]}
+              columns={4}
             />
           </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="approach" className="on-dark bg-navy py-14 text-white lg:py-[calc(48*var(--u))]">
-        <div className="container-site grid gap-10 lg:grid-cols-2">
-          <div>
-            <p className="eyebrow">Our approach</p>
-            <h2 id="approach" className="title-section mt-2 lg:text-[calc(25*var(--u))]">From African farms to your shelves</h2>
-            <div className="mt-5 space-y-5 text-[16px] leading-[1.7] text-white/88">
-              <div>
-                <h3 className="font-semibold text-white">African sourcing focus</h3>
-                <p className="mt-1">We concentrate on products with deep roots in African cuisines: dried fish, staple flours, fruit powders, spices and specialty foods.</p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-white">Commitment to quality</h3>
-                <p className="mt-1">Food safety, traceability and clear product information are central to how we choose and present products.</p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-white">Sustainability</h3>
-                <p className="mt-1">We want our growth to create value for producers and their communities as well as for our customers.</p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-white">International positioning</h3>
-                <p className="mt-1">Starting with Canada, we serve buyers who want African food products, and we welcome inquiries from other markets.</p>
-              </div>
-            </div>
-          </div>
-          <div className="self-center">
-            <StatisticsGrid />
-          </div>
-        </div>
-      </section>
-
-      <section aria-labelledby="brand" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
-        <div className="container-site">
-          <SectionHeading id="brand" eyebrow="Our brand" title="Packaging that carries the bridge" intro="Lamza Foods packaging uses our navy, green and bridge pattern so customers can find our products on the shelf." />
-          <ul className="mt-8 grid gap-5 sm:grid-cols-3">
-            {[
-              { src: '/images/packaging/packaging-gift-box.webp', alt: 'Lamza Foods gift box and jar with tomatoes, basil and spices' },
-              { src: '/images/packaging/packaging-shopping-bag.webp', alt: 'White Lamza Foods shopping bag with the green bridge pattern' },
-              { src: '/images/packaging/packaging-takeaway.webp', alt: 'Lamza Foods kraft bag, food container and wrapped food on a dark table' },
-            ].map((im) => (
-              <li key={im.src} className="relative aspect-square overflow-hidden rounded-md">
-                <Image src={im.src} alt={im.alt} fill sizes="(min-width: 640px) 30vw, 100vw" className="object-cover" />
-              </li>
-            ))}
-          </ul>
         </div>
       </section>
       <CtaBand />

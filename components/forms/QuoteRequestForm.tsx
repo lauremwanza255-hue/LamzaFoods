@@ -13,14 +13,14 @@ type Item = { key: number; product: string; quantity: string; packaging: string 
 let nextKey = 1;
 const newItem = (product = ''): Item => ({ key: nextKey++, product, quantity: '', packaging: '' });
 
-export function QuoteRequestForm({ preselected }: { preselected?: string }) {
+export function QuoteRequestForm({ preselected, businessType = '' }: { preselected?: string; businessType?: string }) {
   const start = () => ({
     fullName: '',
     company: '',
     email: '',
     phone: '',
     country: '',
-    businessType: '',
+    businessType,
     destination: '',
     requirements: '',
     consent: false,
