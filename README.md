@@ -130,7 +130,7 @@ baobab powder, dried caterpillars and dried hibiscus flowers) use real photos su
 **Still from the original mock-up** (the build environment could not reach any stock or
 image-generation service):
 
-- **About section farmland.** The brief asks for fish drying on racks, a lakeshore market or the
+- **About section:** fish-processing and pineapple-harvest photos supplied by Lamza Foods.
   team handling product.
 
 **Replacing a photo.**

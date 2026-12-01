@@ -34,7 +34,7 @@ export default function OurProcessPage() {
         title="From source to shelf"
         intro="Eight stages describe how African food products move from producers to our partners, with quality and traceability in mind at each step."
         crumbs={[{ name: 'Our Process', path: '/our-process' }]}
-        image={{ src: '/images/agriculture/african-farmland-sunrise.webp', alt: '' }}
+        image={{ src: '/images/agriculture/fish-processing.webp', alt: '' }}
       />
       <section aria-labelledby="steps-heading" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site">

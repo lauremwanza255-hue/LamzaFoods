@@ -63,11 +63,18 @@
     "kb": 123
   },
   {
-    "name": "farmland",
-    "kind": "upscaled",
-    "from": "1584x1024",
-    "out": "1200x776",
-    "kb": 105
+    "name": "pineapple-harvest",
+    "kind": "original",
+    "from": "1125x628",
+    "out": "1125x628",
+    "kb": 217
+  },
+  {
+    "name": "fish-processing",
+    "kind": "original",
+    "from": "1500x837",
+    "out": "1400x781",
+    "kb": 183
   },
   {
     "name": "partnership-handshake",

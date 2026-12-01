@@ -6,20 +6,30 @@ import { StatisticsGrid } from './StatisticsGrid';
 export function AboutSection() {
   return (
     <section aria-labelledby="about-title" className="on-dark relative bg-navy text-white">
-      <div className="lg:grid lg:min-h-[calc(300*var(--u))] lg:grid-cols-[calc(446*var(--u))_1fr]">
-        {/* Photograph with the sourcing badge overlapping its lower-left corner */}
+      <div className="lg:grid lg:min-h-[calc(340*var(--u))] lg:grid-cols-[calc(446*var(--u))_1fr]">
+        {/* Two photographs (processing and harvest), with the sourcing badge over the lower one */}
         <div className="relative lg:pl-[calc(49*var(--u))]">
-          <div className="relative aspect-[3/2] lg:aspect-auto lg:h-full">
-            {/* Replace with a real Lamza photo (fish drying on racks, a lakeshore market or the team handling product). */}
-            <Image
-              src="/images/agriculture/african-farmland-sunrise.webp"
-              alt="Rows of green crops on farmland at sunrise, with trees on the horizon"
-              fill
-              sizes="(min-width: 1024px) 39vw, 100vw"
-              className="object-cover"
-            />
+          <div className="grid grid-cols-1 gap-1 sm:grid-cols-2 lg:h-full lg:grid-cols-1 lg:grid-rows-2 lg:gap-[calc(6*var(--u))]">
+            <div className="relative aspect-[16/9] sm:aspect-[4/3] lg:aspect-auto">
+              <Image
+                src="/images/agriculture/fish-processing.webp"
+                alt="Workers in hairnets, aprons and gloves preparing fish on stainless steel drying racks in a processing room"
+                fill
+                sizes="(min-width: 1024px) 39vw, (min-width: 640px) 50vw, 100vw"
+                className="object-cover object-[60%_50%]"
+              />
+            </div>
+            <div className="relative aspect-[16/9] sm:aspect-[4/3] lg:aspect-auto">
+              <Image
+                src="/images/agriculture/pineapple-harvest.webp"
+                alt="Farm workers harvesting pineapples into woven baskets on a large pineapple farm"
+                fill
+                sizes="(min-width: 1024px) 39vw, (min-width: 640px) 50vw, 100vw"
+                className="object-cover object-[50%_65%]"
+              />
+            </div>
           </div>
-          <div className="relative mx-5 -mt-12 rounded-[4px] bg-green p-5 sm:mx-8 sm:max-w-[360px] lg:absolute lg:bottom-[calc(13*var(--u))] lg:left-[calc(30*var(--u))] lg:m-0 lg:w-[calc(176*var(--u))] lg:max-w-none lg:p-[calc(13*var(--u))]">
+          <div className="relative mx-5 -mt-6 rounded-[4px] bg-green p-5 sm:mx-8 sm:max-w-[360px] lg:absolute lg:bottom-[calc(13*var(--u))] lg:left-[calc(30*var(--u))] lg:m-0 lg:w-[calc(176*var(--u))] lg:max-w-none lg:p-[calc(13*var(--u))]">
             <div className="flex items-start gap-3 lg:gap-[calc(8*var(--u))]">
               <MapPin aria-hidden="true" strokeWidth={1.5} className="mt-0.5 size-7 shrink-0 lg:size-[calc(22*var(--u))]" />
               <p className="text-[14px] font-semibold uppercase leading-[1.3] lg:text-[max(11.5px,calc(10*var(--u)))]">

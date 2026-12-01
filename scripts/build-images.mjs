@@ -50,7 +50,8 @@ report.push(await build('dried-caterpillars-photo', 'products/dried-caterpillars
 report.push(await build('dried-usipa-photo', 'products/dried-usipa-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-hibiscus-flowers', 'products/dried-hibiscus-flowers.webp', 1104, { height: 896 }));
 
-report.push(await build('farmland', 'agriculture/african-farmland-sunrise.webp', 1200));
+report.push(await build('pineapple-harvest', 'agriculture/pineapple-harvest.webp', 1125));
+report.push(await build('fish-processing', 'agriculture/fish-processing.webp', 1400));
 report.push(await build('partnership-handshake', 'partnerships/business-handshake.webp', 1000));
 
 // Brand applications (from the brand guide): packaging and bag mock-ups.

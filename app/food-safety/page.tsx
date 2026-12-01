@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata({ title: 'Food Safety', descripti
 export default function FoodSafetyPage() {
   return (
     <>
-      <PageBanner eyebrow="Food safety" title="Our approach to food safety" intro="Food safety, traceability and sustainability are at the heart of everything we do." crumbs={[{ name: 'Food Safety', path: '/food-safety' }]} image={{ src: '/images/agriculture/african-farmland-sunrise.webp', alt: '' }} />
+      <PageBanner eyebrow="Food safety" title="Our approach to food safety" intro="Food safety, traceability and sustainability are at the heart of everything we do." crumbs={[{ name: 'Food Safety', path: '/food-safety' }]} image={{ src: '/images/agriculture/fish-processing.webp', alt: '' }} />
       <section aria-labelledby="principles" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
         <div className="container-site">
           <DraftNotice>principles describe the intended approach. Add specific procedures, inspections or standards only once Lamza Foods has confirmed and documented them.</DraftNotice>

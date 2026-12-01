@@ -23,7 +23,7 @@ export default function AboutPage() {
         title="Rooted in Africa. Serving Canada."
         intro="Familiar food from home, on Canadian shelves."
         crumbs={[{ name: 'About Us', path: '/about' }]}
-        image={{ src: '/images/agriculture/african-farmland-sunrise.webp', alt: '' }}
+        image={{ src: '/images/agriculture/pineapple-harvest.webp', alt: '' }}
       />
 
       <section aria-labelledby="story" className="bg-white py-14 lg:py-[calc(48*var(--u))]">
