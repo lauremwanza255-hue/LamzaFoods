@@ -73,8 +73,9 @@ test('images have alt text and below-the-fold images are lazy', async ({ page })
   expect(missing).toBe(0);
   const heroImg = page.locator('section[aria-labelledby="hero-title"] img');
   await expect(heroImg).not.toHaveAttribute('loading', 'lazy');
-  const farm = page.locator('section[aria-labelledby="about-title"] img');
-  await expect(farm).toHaveAttribute('loading', 'lazy');
+  const aboutImgs = page.locator('section[aria-labelledby="about-title"] img');
+  await expect(aboutImgs).toHaveCount(2);
+  for (const img of await aboutImgs.all()) await expect(img).toHaveAttribute('loading', 'lazy');
 });
 
 test('product pages carry Product structured data with origin and no price', async ({ page }) => {
