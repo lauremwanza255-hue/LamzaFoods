@@ -55,7 +55,7 @@ export default function AboutPage() {
             <h2 id="figures" className="title-section mt-2 lg:text-[calc(25*var(--u))]">Sourcing from six African countries</h2>
             <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.7] text-white/88">
               We source from Malawi, Mozambique, Zambia, the Democratic Republic of the Congo, the Republic of the Congo and
-              Tanzania. Chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus come from Malawi, kapenta from
+              Tanzania. Chambo, usipa, smoked catfish, cassava flour, baobab powder and fruit, moringa, hibiscus, tamarind paste and our fresh produce come from Malawi, kapenta from
               Mozambique and dried caterpillars from Zambia.
             </p>
           </div>

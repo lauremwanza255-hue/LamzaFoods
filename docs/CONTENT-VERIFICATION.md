@@ -51,7 +51,7 @@ okra and African eggplant (garden eggs). Categories are now: Dried & Smoked Fish
 Fruits, Flowers & Pastes, Fresh Produce, and Specialty Foods (formerly "Other Products"; the old
 address redirects).
 
-- [ ] Country of origin for each new product. None is shown until confirmed.
+- [x] Country of origin: Malawi for all seven new products (confirmed by Lamza Foods).
 - [x] Moringa powder is plain moringa powder (confirmed; there is no hibiscus–moringa blend).
 - [ ] Approve the draft descriptions (no health claims).
 - [ ] Fresh produce: confirm it can be supplied to Canada (CFIA import requirements for fresh

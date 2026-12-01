@@ -186,10 +186,10 @@ export const products: Product[] = [
     ],
     primaryImage: null,
     linkLabel: 'View moringa powder',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Moringa Powder | Wholesale | Lamza Foods',
+    seoTitle: 'Moringa Powder from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale moringa leaf powder for African grocers, distributors and food businesses in Canada. Request a quote from Lamza Foods.',
   },
@@ -207,10 +207,10 @@ export const products: Product[] = [
     ],
     primaryImage: null,
     linkLabel: 'View baobab fruit',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Whole Baobab Fruit | Wholesale | Lamza Foods',
+    seoTitle: 'Whole Baobab Fruit from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale whole baobab fruit pods with pulp and seeds, for African grocers and food businesses in Canada. Request a quote.',
   },
@@ -248,10 +248,10 @@ export const products: Product[] = [
     ],
     primaryImage: null,
     linkLabel: 'View tamarind paste',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Tamarind Paste | Wholesale | Lamza Foods',
+    seoTitle: 'Tamarind Paste from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale tamarind paste for African grocers, distributors and restaurants in Canada. Request a quote from Lamza Foods.',
   },
@@ -270,10 +270,10 @@ export const products: Product[] = [
     ],
     primaryImage: img('fresh-mangoes', 'Ripe mangoes packed in a cardboard carton'),
     linkLabel: 'View fresh mangoes',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Fresh Mangoes | Wholesale | Lamza Foods',
+    seoTitle: 'Fresh Mangoes from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale fresh mangoes for grocers, distributors and restaurants in Canada. Ask Lamza Foods about seasonal availability.',
   },
@@ -292,10 +292,10 @@ export const products: Product[] = [
     ],
     primaryImage: img('fresh-pineapples', 'Whole pineapples with green crowns in a carton'),
     linkLabel: 'View fresh pineapples',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Fresh Pineapples | Wholesale | Lamza Foods',
+    seoTitle: 'Fresh Pineapples from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale fresh pineapples for grocers, distributors and restaurants in Canada. Ask Lamza Foods about seasonal availability.',
   },
@@ -314,10 +314,10 @@ export const products: Product[] = [
     ],
     primaryImage: img('fresh-okra', 'Fresh green okra pods in a carton'),
     linkLabel: 'View fresh okra',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'Fresh Okra | Wholesale | Lamza Foods',
+    seoTitle: 'Fresh Okra from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale fresh okra for African grocers, distributors and restaurants in Canada. Ask Lamza Foods about availability.',
   },
@@ -336,10 +336,10 @@ export const products: Product[] = [
     ],
     primaryImage: null,
     linkLabel: 'View African eggplant',
-    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    countryOfOrigin: origin('Malawi'),
     featured: false,
     copyStatus: 'draft',
-    seoTitle: 'African Eggplant (Garden Eggs) | Wholesale | Lamza Foods',
+    seoTitle: 'African Eggplant (Garden Eggs) from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale African eggplant (garden eggs) for African grocers and restaurants in Canada. Ask Lamza Foods about availability.',
   },
