@@ -47,7 +47,7 @@ export type IconName =
   | 'link'
   | 'map-pin';
 
-export type ProductCategorySlug = 'dried-fish' | 'flours-powders' | 'other-products';
+export type ProductCategorySlug = 'dried-fish' | 'flours-powders' | 'fruits-flowers' | 'fresh-produce' | 'specialty-foods';
 
 export type ProductCategory = {
   slug: ProductCategorySlug;

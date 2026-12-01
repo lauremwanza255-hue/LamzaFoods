@@ -44,6 +44,22 @@ The "Products" figure is set to **7+** at Lamza Foods' request (the catalogue li
 - [ ] **Dried caterpillars:** confirm the species name (for example, mopane worms) and that the
   product meets CFIA import requirements for edible insects.
 
+## Products added 1 December 2026
+
+Moringa powder, baobab fruit (whole pods), tamarind paste, fresh mangoes, fresh pineapples, fresh
+okra and African eggplant (garden eggs). Categories are now: Dried & Smoked Fish, Flours & Powders,
+Fruits, Flowers & Pastes, Fresh Produce, and Specialty Foods (formerly "Other Products"; the old
+address redirects).
+
+- [ ] Country of origin for each new product. None is shown until confirmed.
+- [ ] "Hibiscus moringa powder": confirm whether this is plain moringa powder (as listed) or a
+  hibiscus and moringa blend.
+- [ ] Approve the draft descriptions (no health claims).
+- [ ] Fresh produce: confirm it can be supplied to Canada (CFIA import requirements for fresh
+  fruit and vegetables, seasonality, cold chain).
+- [ ] Photos for moringa powder, baobab fruit, tamarind paste and African eggplant (placeholder tiles
+  now). Mango, pineapple and okra use interim crops of the homepage banner.
+
 ## Dried hibiscus flowers (added after the brief)
 
 - [x] **Country of origin:** Malawi (confirmed by Lamza Foods). Shown on the card, product page and

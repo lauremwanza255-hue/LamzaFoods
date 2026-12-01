@@ -1,7 +1,8 @@
 import type { Claim, Product, ProductCategory, ProductCategorySlug } from '@/types/content';
 
 /**
- * Product catalogue, as confirmed by Lamza Foods on 30 November 2026 (dried hibiscus flowers added later)
+ * Product catalogue. The first eight were confirmed on 30 November 2026; moringa powder, baobab fruit,
+ * tamarind paste and fresh produce were added on 1 December 2026 (origins and copy to confirm).
  * (docs/content/Lamza_Foods_Homepage_Content.docx). Origins are confirmed.
  * African spices were dropped from the range.
  */
@@ -16,13 +17,25 @@ export const categories: ProductCategory[] = [
     slug: 'flours-powders',
     name: 'Flours and Powders',
     navLabel: 'Flours & Powders',
-    description: 'Cassava flour and baobab powder from Malawi for traditional staples, drinks and baking.',
+    description: 'Cassava flour, baobab powder and moringa powder for staples, drinks, sauces and baking.',
   },
   {
-    slug: 'other-products',
-    name: 'Other Products',
-    navLabel: 'Other Products',
-    description: 'Traditional African foods beyond fish and flour, including dried caterpillars from Zambia and dried hibiscus flowers from Malawi.',
+    slug: 'fruits-flowers',
+    name: 'Dried Fruits, Flowers and Pastes',
+    navLabel: 'Fruits, Flowers & Pastes',
+    description: 'Whole baobab fruit, dried hibiscus flowers and tamarind paste for drinks, sauces and snacks.',
+  },
+  {
+    slug: 'fresh-produce',
+    name: 'Fresh Produce',
+    navLabel: 'Fresh Produce',
+    description: 'Mangoes, pineapples, okra and African eggplant (garden eggs).',
+  },
+  {
+    slug: 'specialty-foods',
+    name: 'Specialty Foods',
+    navLabel: 'Specialty Foods',
+    description: 'Traditional Southern African foods, including dried caterpillars from Zambia.',
   },
 ];
 
@@ -161,28 +174,52 @@ export const products: Product[] = [
   },
   {
     ...base,
-    id: 'p-caterpillars',
-    slug: 'dried-caterpillars',
-    name: 'Dried Caterpillars',
-    category: 'other-products',
+    id: 'p-moringa',
+    slug: 'moringa-powder',
+    name: 'Moringa Powder',
+    category: 'flours-powders',
     shortDescription:
-      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
+      'Dried, finely milled moringa leaves with an earthy, grassy taste, stirred into soups, sauces, porridge and drinks.',
     fullDescription: [
-      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
+      'Dried, finely milled moringa leaves with an earthy, grassy taste, stirred into soups, sauces, porridge and drinks.',
       quoteLine,
     ],
-    primaryImage: img('dried-caterpillars-photo', 'Dried caterpillars from Zambia piled in a woven basket'),
-    linkLabel: 'View dried caterpillars',
-    countryOfOrigin: origin('Zambia'),
-    seoTitle: 'Dried Caterpillars from Zambia | Wholesale | Lamza Foods',
-    seoDescription: 'Wholesale dried caterpillars from Zambia, a traditional Southern African food, for specialty grocers in Canada. Request a quote.',
+    primaryImage: null,
+    linkLabel: 'View moringa powder',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Moringa Powder | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale moringa leaf powder for African grocers, distributors and food businesses in Canada. Request a quote from Lamza Foods.',
+  },
+  {
+    ...base,
+    id: 'p-baobab-fruit',
+    slug: 'baobab-fruit',
+    name: 'Baobab Fruit (Whole Pods)',
+    category: 'fruits-flowers',
+    shortDescription:
+      'Whole baobab pods with the dry, chalky pulp and seeds still inside, before milling. The tangy pulp is eaten as a snack, soaked for drinks or ground into powder.',
+    fullDescription: [
+      'Whole baobab pods with the dry, chalky pulp and seeds still inside, before milling. The tangy pulp is eaten as a snack, soaked for drinks or ground into powder.',
+      quoteLine,
+    ],
+    primaryImage: null,
+    linkLabel: 'View baobab fruit',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Whole Baobab Fruit | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale whole baobab fruit pods with pulp and seeds, for African grocers and food businesses in Canada. Request a quote.',
   },
   {
     ...base,
     id: 'p-hibiscus',
     slug: 'dried-hibiscus-flowers',
     name: 'Dried Hibiscus Flowers',
-    category: 'other-products',
+    category: 'fruits-flowers',
     shortDescription:
       'Deep red dried hibiscus flowers, known as zobo, bissap or sorrel, steeped to make a tart, refreshing drink served hot or cold.',
     fullDescription: [
@@ -196,6 +233,133 @@ export const products: Product[] = [
     seoTitle: 'Dried Hibiscus Flowers from Malawi | Wholesale | Lamza Foods',
     seoDescription:
       'Wholesale dried hibiscus flowers from Malawi for zobo and bissap drinks, supplied to African grocers, distributors and restaurants in Canada. Request a quote.',
+  },
+  {
+    ...base,
+    id: 'p-tamarind',
+    slug: 'tamarind-paste',
+    name: 'Tamarind Paste',
+    category: 'fruits-flowers',
+    shortDescription:
+      'Thick, sour-sweet paste made from tamarind pulp, used to add tang to stews, sauces, chutneys and drinks.',
+    fullDescription: [
+      'Thick, sour-sweet paste made from tamarind pulp, used to add tang to stews, sauces, chutneys and drinks.',
+      quoteLine,
+    ],
+    primaryImage: null,
+    linkLabel: 'View tamarind paste',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Tamarind Paste | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale tamarind paste for African grocers, distributors and restaurants in Canada. Request a quote from Lamza Foods.',
+  },
+  {
+    ...base,
+    id: 'p-mango',
+    slug: 'fresh-mangoes',
+    name: 'Fresh Mangoes',
+    category: 'fresh-produce',
+    shortDescription:
+      'Sweet, juicy mangoes, packed in cartons for retail and foodservice.',
+    fullDescription: [
+      'Sweet, juicy mangoes, packed in cartons for retail and foodservice.',
+      'Availability is seasonal; ask us about current supply.',
+      quoteLine,
+    ],
+    primaryImage: img('fresh-mangoes', 'Ripe mangoes packed in a cardboard carton'),
+    linkLabel: 'View fresh mangoes',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Fresh Mangoes | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale fresh mangoes for grocers, distributors and restaurants in Canada. Ask Lamza Foods about seasonal availability.',
+  },
+  {
+    ...base,
+    id: 'p-pineapple',
+    slug: 'fresh-pineapples',
+    name: 'Fresh Pineapples',
+    category: 'fresh-produce',
+    shortDescription:
+      'Whole pineapples with their crowns, packed in cartons for retail and foodservice.',
+    fullDescription: [
+      'Whole pineapples with their crowns, packed in cartons for retail and foodservice.',
+      'Availability is seasonal; ask us about current supply.',
+      quoteLine,
+    ],
+    primaryImage: img('fresh-pineapples', 'Whole pineapples with green crowns in a carton'),
+    linkLabel: 'View fresh pineapples',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Fresh Pineapples | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale fresh pineapples for grocers, distributors and restaurants in Canada. Ask Lamza Foods about seasonal availability.',
+  },
+  {
+    ...base,
+    id: 'p-okra',
+    slug: 'fresh-okra',
+    name: 'Fresh Okra',
+    category: 'fresh-produce',
+    shortDescription:
+      'Tender green okra pods for okra soup, stews and sauces.',
+    fullDescription: [
+      'Tender green okra pods for okra soup, stews and sauces.',
+      'Availability is seasonal; ask us about current supply.',
+      quoteLine,
+    ],
+    primaryImage: img('fresh-okra', 'Fresh green okra pods in a carton'),
+    linkLabel: 'View fresh okra',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'Fresh Okra | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale fresh okra for African grocers, distributors and restaurants in Canada. Ask Lamza Foods about availability.',
+  },
+  {
+    ...base,
+    id: 'p-eggplant',
+    slug: 'african-eggplant',
+    name: 'African Eggplant (Garden Eggs)',
+    category: 'fresh-produce',
+    shortDescription:
+      'Small, round, slightly bitter African eggplants, known as garden eggs, eaten raw or cooked into stews and sauces.',
+    fullDescription: [
+      'Small, round, slightly bitter African eggplants, known as garden eggs, eaten raw or cooked into stews and sauces.',
+      'Availability is seasonal; ask us about current supply.',
+      quoteLine,
+    ],
+    primaryImage: null,
+    linkLabel: 'View African eggplant',
+    countryOfOrigin: null, // origin to be confirmed by Lamza Foods
+    featured: false,
+    copyStatus: 'draft',
+    seoTitle: 'African Eggplant (Garden Eggs) | Wholesale | Lamza Foods',
+    seoDescription:
+      'Wholesale African eggplant (garden eggs) for African grocers and restaurants in Canada. Ask Lamza Foods about availability.',
+  },
+  {
+    ...base,
+    id: 'p-caterpillars',
+    slug: 'dried-caterpillars',
+    name: 'Dried Caterpillars',
+    category: 'specialty-foods',
+    shortDescription:
+      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
+    fullDescription: [
+      'Sourced from Zambia, dried caterpillars are a traditional food across Southern Africa, fried with onion and tomato or added to stews.',
+      quoteLine,
+    ],
+    primaryImage: img('dried-caterpillars-photo', 'Dried caterpillars from Zambia piled in a woven basket'),
+    linkLabel: 'View dried caterpillars',
+    countryOfOrigin: origin('Zambia'),
+    seoTitle: 'Dried Caterpillars from Zambia | Wholesale | Lamza Foods',
+    seoDescription: 'Wholesale dried caterpillars from Zambia, a traditional Southern African food, for specialty grocers in Canada. Request a quote.',
   },
 ];
 

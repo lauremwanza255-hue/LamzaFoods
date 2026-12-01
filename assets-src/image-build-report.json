@@ -63,6 +63,27 @@
     "kb": 123
   },
   {
+    "name": "fresh-mangoes",
+    "kind": "crop",
+    "from": "500x330",
+    "out": "552x448",
+    "kb": 36
+  },
+  {
+    "name": "fresh-pineapples",
+    "kind": "crop",
+    "from": "520x330",
+    "out": "552x448",
+    "kb": 48
+  },
+  {
+    "name": "fresh-okra",
+    "kind": "crop",
+    "from": "340x340",
+    "out": "552x448",
+    "kb": 34
+  },
+  {
     "name": "pineapple-harvest",
     "kind": "original",
     "from": "1125x628",

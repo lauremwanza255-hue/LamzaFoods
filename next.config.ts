@@ -38,6 +38,7 @@ const nextConfig: NextConfig = {
       { source: '/products/edible-dried-caterpillars', destination: '/products/dried-caterpillars', permanent: true },
       { source: '/products/african-spices', destination: '/products', permanent: true },
       { source: '/products/category/african-spices', destination: '/products', permanent: true },
+      { source: '/products/category/other-products', destination: '/products/category/specialty-foods', permanent: true },
       { source: '/markets', destination: '/who-we-serve', permanent: true },
       { source: '/markets/canada', destination: '/who-we-serve', permanent: true },
       { source: '/markets/retail', destination: '/who-we-serve/retailers', permanent: true },

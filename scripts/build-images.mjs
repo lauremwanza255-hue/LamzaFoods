@@ -49,6 +49,8 @@ report.push(await build('baobab-powder-photo', 'products/baobab-powder-photo.web
 report.push(await build('dried-caterpillars-photo', 'products/dried-caterpillars-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-usipa-photo', 'products/dried-usipa-photo.webp', 1104, { height: 896 }));
 report.push(await build('dried-hibiscus-flowers', 'products/dried-hibiscus-flowers.webp', 1104, { height: 896 }));
+// Fresh produce: interim crops of the homepage banner until dedicated photos arrive.
+for (const p of ['fresh-mangoes', 'fresh-pineapples', 'fresh-okra']) report.push(await build(p, `products/${p}.webp`, 552, { height: 448 }));
 
 report.push(await build('pineapple-harvest', 'agriculture/pineapple-harvest.webp', 1125));
 report.push(await build('fish-processing', 'agriculture/fish-processing.webp', 1400));

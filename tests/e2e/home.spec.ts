@@ -28,8 +28,8 @@ test.describe('homepage', () => {
       'Smoked Catfish',
       'Cassava Flour',
       'Baobab Powder',
-      'Dried Caterpillars',
       'Dried Hibiscus Flowers',
+      'Dried Caterpillars',
     ]);
     await expect(page.locator('body')).not.toContainText(/African Spices|100%|50\+|Nutritious|123 4567/);
   });

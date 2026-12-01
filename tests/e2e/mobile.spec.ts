@@ -9,7 +9,7 @@ test('mobile menu opens, locks scroll, expands products and closes on Escape', a
   expect(await page.evaluate(() => document.body.classList.contains('menu-open'))).toBe(true);
   const panel = page.locator('header nav[aria-label="Main"]').last();
   await panel.getByRole('button', { name: 'Products' }).click();
-  await expect(panel.getByRole('link', { name: 'Other Products' })).toBeVisible();
+  await expect(panel.getByRole('link', { name: 'Specialty Foods' })).toBeVisible();
   await expect(panel.getByRole('link', { name: 'Request a Wholesale Quote' })).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('button', { name: 'Open menu' })).toHaveAttribute('aria-expanded', 'false');

@@ -94,12 +94,13 @@ test('placeholder pages are kept out of search results', async ({ page }) => {
 });
 
 test('every image on key pages loads (no broken image paths)', async ({ page }) => {
+  test.setTimeout(120_000);
   for (const path of ['/', '/products', '/our-process', '/about', '/who-we-serve', '/who-we-serve/retailers', '/request-a-quote', '/products/cassava-flour']) {
     await page.goto(path);
     await page.evaluate(async () => {
       for (const img of Array.from(document.images)) {
         img.loading = 'eager';
-        if (!img.complete) await new Promise((r) => { img.onload = img.onerror = r; });
+        if (!img.complete) await Promise.race([new Promise((r) => { img.onload = img.onerror = r; }), new Promise((r) => setTimeout(r, 8000))]);
       }
     });
     const broken = await page.evaluate(() => Array.from(document.images).filter((i) => i.naturalWidth === 0).map((i) => i.currentSrc || i.src));

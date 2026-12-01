@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('search filters products, shows an empty state and resets', async ({ page }) => {
   await page.goto('/products');
   const results = page.locator('#product-results li');
-  await expect(results).toHaveCount(8);
+  await expect(results).toHaveCount(15);
   await page.getByLabel('Search products').fill('kapenta');
   await expect(results).toHaveCount(1);
   await expect(page.getByRole('status').first()).toContainText('Showing 1 product');
@@ -13,14 +13,15 @@ test('search filters products, shows an empty state and resets', async ({ page }
   await expect(page.getByRole('heading', { name: 'No products match your search' })).toBeVisible();
   await page.locator('#product-results').getByRole('link', { name: 'Clear filters' }).click();
   await expect(page.getByLabel('Search products')).toHaveValue('');
-  await expect(results).toHaveCount(8);
+  await expect(results).toHaveCount(15);
 });
 
 test('category filter narrows the catalogue', async ({ page }) => {
   await page.goto('/products');
   await page.getByRole('navigation', { name: 'Product categories' }).getByRole('link', { name: 'Flours and Powders' }).click();
   await expect(page).toHaveURL(/category\/flours-powders/);
-  await expect(page.locator('#product-results li')).toHaveCount(2);
+  await expect(page.locator('#product-results li')).toHaveCount(3);
+  await expect(page.locator('#product-results')).toContainText('Moringa Powder');
   await expect(page.locator('#product-results')).toContainText('Cassava Flour');
   await expect(page.locator('#product-results')).toContainText('Baobab Powder');
 });
@@ -61,4 +62,14 @@ test('dried hibiscus flowers shows its confirmed origin', async ({ page }) => {
   await page.goto('/');
   const card = page.locator('article', { has: page.getByRole('link', { name: 'Dried Hibiscus Flowers' }) });
   await expect(card.getByText('Origin: Malawi')).toBeVisible();
+});
+
+test('new categories list their products, and products without photos show the placeholder', async ({ page }) => {
+  await page.goto('/products/category/fresh-produce');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fresh Produce');
+  await expect(page.locator('#product-results li')).toHaveCount(4);
+  await page.goto('/products/category/fruits-flowers');
+  for (const n of ['Baobab Fruit (Whole Pods)', 'Dried Hibiscus Flowers', 'Tamarind Paste']) await expect(page.locator('#product-results')).toContainText(n);
+  await page.goto('/products/tamarind-paste');
+  await expect(page.locator('main section').first().getByText('Photo coming soon')).toBeVisible();
 });

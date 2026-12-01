@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/seo';
 export const metadata: Metadata = pageMetadata({
   title: 'African Food Products',
   description:
-    'Wholesale African dried fish and staples from Malawi, Mozambique and Zambia: chambo, usipa, kapenta, smoked catfish, cassava flour, baobab powder, dried caterpillars and dried hibiscus flowers.',
+    'Wholesale African dried fish and staples from Malawi, Mozambique and Zambia: chambo, usipa, kapenta, smoked catfish, flours and powders, baobab fruit, hibiscus, tamarind paste, fresh produce and specialty foods.',
   path: '/products',
 });
 
@@ -17,8 +17,8 @@ export default function ProductsPage() {
     <>
       <PageBanner
         eyebrow="Our products"
-        title="Traditional African dried fish and staples"
-        intro="Traditional African dried fish and staples from Malawi, Mozambique and Zambia, available wholesale to Canadian grocers, distributors and restaurants. Request a quote for current pack sizes."
+        title="Traditional African foods, supplied wholesale"
+        intro="Dried and smoked fish, flours and powders, baobab, hibiscus and tamarind, fresh produce and specialty foods for Canadian grocers, distributors and restaurants. Request a quote for current pack sizes."
         crumbs={[{ name: 'Products', path: '/products' }]}
         image={{ src: '/images/products/dried-usipa-photo.webp', alt: '' }}
       />
