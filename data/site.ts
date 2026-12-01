@@ -187,7 +187,7 @@ export const companyStats = (): Stat[] => [
   {
     icon: 'package',
     heading: 'Products',
-    value: { value: '7+', verified: true, source: 'Lamza Foods, 1 Dec 2026' },
+    value: { value: '10+', verified: true, source: 'Lamza Foods, 1 Dec 2026' },
     caption: 'in our wholesale range',
   },
   {
