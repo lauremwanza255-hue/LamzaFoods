@@ -115,6 +115,10 @@ docs/                verification checklist, test report, Supabase schema, visua
 
 ## Photography
 
+**Homepage banner.** Supplied by Lamza Foods (`assets-src/originals/hero-banner.jpg`), built at
+2000 px. It is also used for the Who We Serve, Become a Partner and Distributors banners and the
+social-sharing image.
+
 **Product photos.** All eight products (chambo, usipa, kapenta, smoked catfish, cassava flour,
 baobab powder, dried caterpillars and dried hibiscus flowers) use real photos supplied by Lamza Foods.
 
@@ -126,9 +130,6 @@ baobab powder, dried caterpillars and dried hibiscus flowers) use real photos su
 **Still from the original mock-up** (the build environment could not reach any stock or
 image-generation service):
 
-- **Hero.** Its printed pack claims were removed; the original crop is kept at
-  `assets-src/crops/hero-with-pack-claims.png`. The brief asks for a real photo of chambo, kapenta
-  and catfish.
 - **About section farmland.** The brief asks for fish drying on racks, a lakeshore market or the
   team handling product.
 

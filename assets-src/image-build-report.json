@@ -1,10 +1,10 @@
 [
   {
-    "name": "hero",
-    "kind": "crop",
-    "from": "636x368",
-    "out": "1400x810",
-    "kb": 125
+    "name": "hero-banner",
+    "kind": "original",
+    "from": "2000x848",
+    "out": "2000x848",
+    "kb": 279
   },
   {
     "name": "dried-salted-chambo",

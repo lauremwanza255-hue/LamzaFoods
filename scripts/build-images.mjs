@@ -37,7 +37,8 @@ async function build(name, outRel, width, { quality = 82, sharpen = true, height
 }
 
 const report = [];
-report.push(await build('hero', 'hero/lamza-hero-dried-fish-staples.webp', 1400));
+// Homepage banner supplied by Lamza Foods (assets-src/originals/hero-banner.jpg).
+report.push(await build('hero-banner', 'hero/lamza-hero-banner.webp', 2000, { quality: 84 }));
 
 // Real product photography is rendered at 2x so detail pages stay sharp.
 report.push(await build('dried-salted-chambo', 'products/dried-salted-chambo.webp', 1104, { height: 896 }));
@@ -61,7 +62,7 @@ for (const n of ['packaging-gift-box', 'packaging-shopping-bag', 'packaging-take
 // Social sharing image: navy ground, dark logo, hero photography.
 {
   const W = 1200, H = 630;
-  const hero = await sharp(source('hero').file).resize({ width: 760, height: H, fit: 'cover', position: 'right' }).toBuffer();
+  const hero = await sharp(source('hero-banner').file).resize({ width: 760, height: H, fit: 'cover', position: 'right' }).toBuffer();
   const fade = Buffer.from(
     `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="${H}"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#1A2453" stop-opacity="1"/><stop offset="0.35" stop-color="#1A2453" stop-opacity="0"/></linearGradient></defs><rect width="760" height="${H}" fill="url(#g)"/></svg>`,
   );

@@ -23,7 +23,7 @@ export default function WhoWeServePage() {
         title="Built for businesses that sell and cook African food"
         intro="Whether you run a neighbourhood African grocery or buy for a restaurant group, you need products your customers recognize, priced for resale and supplied consistently."
         crumbs={[{ name: 'Who We Serve', path: '/who-we-serve' }]}
-        image={{ src: '/images/hero/lamza-hero-dried-fish-staples.webp', alt: '', position: 'object-[70%_50%]' }}
+        image={{ src: '/images/hero/lamza-hero-banner.webp', alt: '', position: 'object-right' }}
       />
       <section aria-label="Customer types" className="bg-white py-14 lg:py-[calc(44*var(--u))]">
         <div className="container-site">

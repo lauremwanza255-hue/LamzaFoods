@@ -78,7 +78,7 @@ instead of "5+".
 | Dried caterpillars | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-caterpillars-full.jpg` |
 | Dried hibiscus flowers | **Real product photo** supplied by Lamza Foods; full-size original in `assets-src/originals/dried-hibiscus-flowers-full.jpg` |
 | Dried usipa | **Real product photo** supplied by Lamza Foods (30 Nov 2026); full-size original in `assets-src/originals/dried-usipa-full.jpg` |
-| Hero | Mock-up photo with the pack claims removed. The pouch artwork is AI-style, not a real pack. Replace with a real photo of chambo, kapenta and catfish |
+| Hero banner | **Supplied by Lamza Foods** (1 Dec 2026). It also shows mangoes, pineapples, okra, soybeans and loose-leaf tea, which are not in the catalogue. Confirm you are happy to show them, or that they are planned products |
 | About section | Still the crop-field photo. The brief asks for fish drying on racks, a lakeshore market or the team handling product |
 | Final call to action | Handshake photo removed; it now uses the brand pattern |
 

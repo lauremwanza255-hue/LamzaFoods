@@ -65,7 +65,7 @@ export const segments: Segment[] = [
       { title: 'Distribution partnerships', body: 'Open to partners who want to carry our range in regions we don’t yet reach.' },
       { title: 'Advance notice', body: 'If supply changes, we tell you before it affects your order.' },
     ],
-    image: '/images/hero/lamza-hero-dried-fish-staples.webp',
+    image: '/images/hero/lamza-hero-banner.webp',
   },
   {
     slug: 'restaurants',

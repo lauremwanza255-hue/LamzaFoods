@@ -33,7 +33,7 @@ export default async function BecomeAPartnerPage({ searchParams }: { searchParam
         title="Let’s grow together."
         intro="Lamza Foods works with retailers, wholesalers, distributors, importers and food businesses that want to offer authentic African food products. Tell us about your business and what you need."
         crumbs={[{ name: 'Become a Partner', path: '/become-a-partner' }]}
-        image={{ src: '/images/hero/lamza-hero-dried-fish-staples.webp', alt: '', position: 'object-[70%_50%]' }}
+        image={{ src: '/images/hero/lamza-hero-banner.webp', alt: '', position: 'object-right' }}
       />
       <section aria-labelledby="benefits-heading" className="bg-white py-12 lg:py-[calc(40*var(--u))]">
         <div className="container-site">
