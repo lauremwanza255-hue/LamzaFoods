@@ -52,10 +52,11 @@ export default function AboutPage() {
         <div className="container-site grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
           <div>
             <p className="eyebrow">Where our products come from</p>
-            <h2 id="figures" className="title-section mt-2 lg:text-[calc(25*var(--u))]">Sourced in Malawi, Mozambique and Zambia</h2>
+            <h2 id="figures" className="title-section mt-2 lg:text-[calc(25*var(--u))]">Sourcing from six African countries</h2>
             <p className="mt-4 max-w-[52ch] text-[16px] leading-[1.7] text-white/88">
-              Chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus flowers from Malawi. Kapenta from Mozambique. Dried
-              caterpillars from Zambia.
+              We source from Malawi, Mozambique, Zambia, the Democratic Republic of the Congo, the Republic of the Congo and
+              Tanzania. Chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus come from Malawi, kapenta from
+              Mozambique and dried caterpillars from Zambia.
             </p>
           </div>
           <StatisticsGrid />

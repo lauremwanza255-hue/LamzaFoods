@@ -1,11 +1,10 @@
 import { companyStats } from '@/data/site';
-import { products } from '@/data/products';
 import { showClaim } from '@/lib/config';
 import { Icon } from '@/components/ui/Icon';
 
-/** Figures confirmed by Lamza Foods (30 Nov 2026). The product count follows the live catalogue. */
+/** Figures confirmed by Lamza Foods (data/site.ts). */
 export function StatisticsGrid({ className = '' }: { className?: string }) {
-  const stats = companyStats(products.length).filter((s) => showClaim(s.value));
+  const stats = companyStats().filter((s) => showClaim(s.value));
   if (!stats.length) return null;
   return (
     <dl className={`grid grid-cols-1 gap-6 min-[400px]:grid-cols-3 lg:gap-x-[calc(14*var(--u))] ${className}`}>

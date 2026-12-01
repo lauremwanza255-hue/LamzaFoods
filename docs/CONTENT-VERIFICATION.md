@@ -14,10 +14,12 @@ everything still marked unverified.
 | Origins: Malawi for chambo, usipa, smoked catfish, cassava flour, baobab powder and hibiscus flowers; Mozambique for kapenta; Zambia for caterpillars | Product cards and pages, About badge, Product JSON-LD |
 | Email: contact.lamzafoods@gmail.com | Footer, contact page, Organization JSON-LD |
 | Lamza Foods is a trade name of Lamza Global Holdings Inc. | About ("operated by"), footer, copyright, Organization `legalName` |
-| Figures: 10+ direct partnerships with producers and suppliers; 3 sourcing countries | About section stats |
+| Figures: 10+ direct partnerships with producers and suppliers; 7+ products; 6 sourcing countries (Malawi, Mozambique, Zambia, DRC, Republic of the Congo, Tanzania), updated 1 Dec 2026 | About section stats and badge |
 
-The "Products" figure is the live catalogue count (currently **7**), as the brief recommends
-instead of "5+".
+The "Products" figure is set to **7+** at Lamza Foods' request (the catalogue lists 8).
+
+- [ ] Confirm "Congo" means the Republic of the Congo (Brazzaville), separate from the DRC. The site counts them as two countries.
+- [ ] No catalogue product is currently listed as coming from the DRC, Congo or Tanzania. Add the origin to those products when they are listed.
 
 ## Removed because they could not be supported
 

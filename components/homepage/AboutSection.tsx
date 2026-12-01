@@ -33,11 +33,11 @@ export function AboutSection() {
             <div className="flex items-start gap-3 lg:gap-[calc(8*var(--u))]">
               <MapPin aria-hidden="true" strokeWidth={1.5} className="mt-0.5 size-7 shrink-0 lg:size-[calc(22*var(--u))]" />
               <p className="text-[14px] font-semibold uppercase leading-[1.3] lg:text-[max(11.5px,calc(10*var(--u)))]">
-                Sourced in Malawi, Mozambique and Zambia
+                Sourcing from six African countries
               </p>
             </div>
             <p className="mt-3 text-[15px] leading-[1.5] lg:mt-[calc(8*var(--u))] lg:text-[max(11.5px,calc(9.8*var(--u)))] lg:leading-[1.45]">
-              Fish, flours and hibiscus from Malawi, kapenta from Mozambique, caterpillars from Zambia.
+              Malawi, Mozambique, Zambia, the DRC, Congo and Tanzania.
             </p>
           </div>
         </div>

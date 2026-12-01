@@ -178,7 +178,7 @@ export const reasons: Feature[] = [
 ];
 
 /** About section figures, confirmed by Lamza Foods on 30 November 2026. */
-export const companyStats = (productCount: number): Stat[] => [
+export const companyStats = (): Stat[] => [
   {
     icon: 'users',
     heading: 'Direct partnerships',
@@ -188,14 +188,14 @@ export const companyStats = (productCount: number): Stat[] => [
   {
     icon: 'package',
     heading: 'Products',
-    value: { value: String(productCount), verified: true, source: 'live catalogue count' },
+    value: { value: '7+', verified: true, source: 'Lamza Foods, 1 Dec 2026' },
     caption: 'in our wholesale range',
   },
   {
     icon: 'globe',
     heading: 'Sourcing countries',
-    value: { value: '3', verified: true, source: 'Malawi, Mozambique, Zambia' },
-    caption: 'Malawi, Mozambique and Zambia',
+    value: { value: '6', verified: true, source: 'Lamza Foods, 1 Dec 2026' },
+    caption: 'Malawi, Mozambique, Zambia, DRC, Congo and Tanzania',
   },
 ];
 
